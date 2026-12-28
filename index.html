@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MY DAILY NEWS</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5f7;color:#20242c;font-family:Arial,sans-serif}
+header{background:#17243a;color:white;padding:28px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+header h1{margin:0;font-size:25px;letter-spacing:2px}
+header p{color:#bdc8d8;margin:8px 0 0;font-size:13px}
+main{max-width:1100px;margin:30px auto;padding:0 18px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:25px}
+nav button{border:0;border-radius:20px;padding:11px 17px;background:white;color:#333;cursor:pointer}
+nav button.active{background:#17243a;color:white}
+#news{display:grid;gap:12px}
+.article{background:white;padding:20px;border-radius:10px;cursor:pointer;border:1px solid #e7e9ed}
+.article:hover{border-color:#8295b4}
+.category{font-size:12px;color:#607da8;font-weight:bold}
+.article h2{font-size:17px;margin:9px 0}
+.article p{font-size:13px;color:#777;margin:0}
+#detail{display:none;background:white;padding:25px;border-radius:12px;margin-top:20px;line-height:1.8}
+#detail a{color:#315f9e}
+.empty{background:white;padding:35px;text-align:center;border-radius:10px;color:#777}
+button.refresh{background:#fff;color:#17243a;border:1px solid #ddd;padding:10px 15px;border-radius:7px;cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+<div>
+<h1>MY DAILY NEWS</h1>
+<p>내 관심 분야의 주요 뉴스를 매일 한눈에</p>
+</div>
+<button class="refresh" onclick="loadNews()">뉴스 새로고침 ↻</button>
+</header>
+<main>
+<nav id="tabs"></nav>
+<div id="news"></div>
+<div id="detail"></div>
+</main>
+<script>
+const categories=["전체","패션·유통","패딩·아우터","국내 명품","국내야구","테니스"];
+let articles=[];
+let selected="전체";
+
+function renderTabs(){
+document.getElementById("tabs").innerHTML=categories.map(c=>
+`<button class="${selected===c?'active':''}" onclick="selectCategory('${c}')">${c}</button>`
+).join("");
+}
+function selectCategory(c){
+selected=c;
+document.getElementById("detail").style.display="none";
+renderTabs();renderNews();
+}
+function renderNews(){
+const list=selected==="전체"?articles:articles.filter(a=>a.category===selected);
+document.getElementById("news").innerHTML=list.length?list.map((a,i)=>`
+<div class="article" onclick="showDetail(${articles.indexOf(a)})">
+<div class="category">${a.category||"뉴스"}</div>
+<h2>${escapeHtml(a.title)}</h2>
+<p>${escapeHtml(a.date||"")} · 기사 요약 보기 →</p>
+</div>`).join(""):`<div class="empty">아직 뉴스가 없습니다.<br>뉴스 자동 수집 설정 후 기사가 표시됩니다.</div>`;
+}
+function showDetail(i){
+const a=articles[i];
+const d=document.getElementById("detail");
+d.style.display="block";
+d.innerHTML=`<div class="category">${escapeHtml(a.category||"뉴스")}</div>
+<h2>${escapeHtml(a.title)}</h2>
+<p>${escapeHtml(a.summary||"기사 요약을 준비 중입니다.")}</p>
+<p><a href="${escapeHtml(a.link||"#")}" target="_blank" rel="noopener">원문 기사 보기 ↗</a></p>
+<button onclick="document.getElementById('detail').style.display='none'">닫기</button>`;
+d.scrollIntoView({behavior:"smooth"});
+}
+function escapeHtml(s){
+return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+async function loadNews(){
+try{
+const response=await fetch("./news.json?"+Date.now());
+const data=await response.json();
+articles=data.articles||[];
+}catch(e){articles=[];}
+renderTabs();renderNews();
+}
+loadNews();
+</script>
+</body>
+</html>
