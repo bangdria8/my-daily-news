@@ -17,11 +17,13 @@ CATEGORIES = {
         "패딩 아우터 시장",
         "다운 재킷 패션 브랜드"
     ],
-    "국내 명품": [
-        "국내 명품 시장 럭셔리 패션"
+    "명품": [
+        "명품 시장 럭셔리 패션"
     ],
     "국내야구": [
         "KBO 프로야구"
+        "KBO 구단 선수 경기",
+        "프로야구 FA 트레이드 신인"
     ],
     "테니스": [
         "국내 테니스 ATP WTA"
@@ -86,8 +88,28 @@ def collect_news():
                 seen.add(link)
 
                 summary = clean_text(
-                    entry.get("summary", "")
-                )
+    entry.get("summary", "")
+)
+
+# 국내야구 카테고리에서 해외축구 기사 제외
+if category == "국내야구":
+    exclude_words = [
+        "프리미어리그", "EPL", "라리가",
+        "분데스리가", "세리에A", "리그앙",
+        "챔피언스리그", "유로파리그",
+        "해외축구", "유럽축구", "손흥민",
+        "김민재", "이강인", "토트넘",
+        "맨체스터", "리버풀", "아스널",
+        "바르셀로나", "레알 마드리드"
+    ]
+
+    text_to_check = title + " " + summary
+
+    if any(word.lower() in text_to_check.lower()
+           for word in exclude_words):
+        continue
+
+seen.add(link)
 
                 if not summary:
                     summary = "원문 기사를 확인해 주세요."
