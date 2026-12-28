@@ -1,894 +1,642 @@
 {
-  "updated_at": "2026-12-28T15:20:34.805621+09:00",
+  "updated_at": "2026-12-28T17:30:59.659102+09:00",
   "articles": [
     {
-      "category": "패션·유통",
-      "title": "[기획] 2027년 산업 전망, 반도체 호황은 어디까지 번질까 - 산업종합저널",
-      "summary": "[기획] 2027년 산업 전망, 반도체 호황은 어디까지 번질까 산업종합저널",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wYXRneFBEekNkTjljSFd3WUxsTU03Q2FxU184OVRiZWV2bmNpOGxSTlEzcjZGWUtrSnBoRldoSHB1R0ZOSDdXQVNJTjl5OVB1UDJB?oc=5",
-      "date": "2026-12-28T15:12:27+09:00"
+      "category": "국내야구",
+      "title": "\"2031년까지 티빙서 프로야구 본다\"…CJ ENM, KBO와 온라인 중계권 재계약 [공시pick] - 조세일보",
+      "summary": "\"2031년까지 티빙서 프로야구 본다\"…CJ ENM, KBO와 온라인 중계권 재계약 [공시pick] 조세일보",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WeWtzRjVMR2tRYWlQSnEtLXhJVmRmYjVxdkNUazRrNlByYldoclpIU3RMVGpId0ZJbW83WHpMOHlZbjV6SXB0YWREVEJnN2dWLUhxdDlmS1VwSEVUNWQ2VUF4UVJ6ekRoa1Z3bXIyVTJibkx1?oc=5",
+      "published_at": "2026-12-28T17:02:19+09:00"
+    },
+    {
+      "category": "테니스",
+      "title": "다시 태어난대도 고독한 도전자로… 크리스탈, 빛나는 안녕 [장수정 인터뷰 - ②] - 테니스코리아",
+      "summary": "다시 태어난대도 고독한 도전자로… 크리스탈, 빛나는 안녕 [장수정 인터뷰 - ②] 테니스코리아",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kWHNfZHE0eUZibGd0UnBlWFREdEJ6UE1WQ1NHMlVjS0RkMUpQWFZTWDlFUWxFRlFwa2RTY1NUdFNpLW9fbXB5UnVUMndzcW82UFQ4Q1V2Z0RTanB2RlV5NGN6WEZPZ1AweVE?oc=5",
+      "published_at": "2026-12-28T16:50:18+09:00"
+    },
+    {
+      "category": "국내야구",
+      "title": "CJ ENM, KBO 중계권 5년 계약 체결…금액은 '비공개' - 연합인포맥스",
+      "summary": "CJ ENM, KBO 중계권 5년 계약 체결…금액은 '비공개' 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jWF9fcmRRMzYyQXBlUk1JWDBhQXdBNjY1bVMxRkdRUWl6SzFHaGlTT0UyMklrNHZDUy1MUjdOWkl1bW5yd1RvOXF5akdiOFhMQXkxZGpiS1Zrb2hnR1FMY251WGp5cjZKVHV0NlNQUG4?oc=5",
+      "published_at": "2026-12-28T16:23:31+09:00"
+    },
+    {
+      "category": "국내야구",
+      "title": "CJ ENM, KBO리그 중계권 계약 체결… 2027~2031년 독점 확보 - 파이낸스투데이",
+      "summary": "CJ ENM, KBO리그 중계권 계약 체결… 2027~2031년 독점 확보 파이낸스투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ySGJsT3E3U2JIcDFQaDBLcllOV1BTTkZPclJiZFY1MFBRdFFFM3l4Y2hTb3RFcUJReE5mVHhreUVuenhEeFlObzJjT3JiSjJERWN4SC1SOEtpdmxsYllpemxrZUlCa3o2dVJ2bA?oc=5",
+      "published_at": "2026-12-28T16:13:06+09:00"
+    },
+    {
+      "category": "국내 명품",
+      "title": "한·일 도예 명품 한자리에…양산 법기리 요지 전시 개막 - 연합뉴스",
+      "summary": "한·일 도예 명품 한자리에…양산 법기리 요지 전시 개막 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MTldnQVJRdjdzMVFUMFQxeG9PT3ZzSUFzWUhjMGVFNHUyZlBjc250bHh3R1pLTjFVQ3lBYWhsOUN3R2I0WlNYcmFpRzRCMUZYb0dCajFPZ2hRSmfSAWBBVV95cUxPZjNvRGtTOUlQb1dfR2hKc1lXWlhEclpEOUZlM2ZuRGRWNVRScGgtZmVqWGFBVk1ia09TZnBDMXlQa1gwQnB2UzR0WW4xb3g2NEF6RlRtanlkZjFEdXZEZGg?oc=5",
+      "published_at": "2026-12-28T16:10:57+09:00"
+    },
+    {
+      "category": "패딩·아우터",
+      "title": "짱구 선생님 ‘나미리’ 패딩, 여기를 묶어야 날씬해 보입니다 - 얼루어 코리아",
+      "summary": "짱구 선생님 ‘나미리’ 패딩, 여기를 묶어야 날씬해 보입니다 얼루어 코리아",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQR0xVZmtJMzREQ24yMFQzMmxFLUZVbjlpNmM5U3JfMGEwMEpYQ3M0djZtTEE0VDYtRWNieWJjaTFuQlRCVHNYRXYwRElISEFNWnluQ3VtZURKQlNHOGViMV9KWXVqTU15bzhlSmt3aGZMaDNNaF8wQ09WMzdRN29Vb2I5UUltTHYwa0xRbl9YdUlYemlSU1JXOUx4eU1ISUhmVFd0bVVZYkdGM1ZGVWhZZWhsTFBuZ3pKMUdmQ3hHNFd4NUdNNmM4QmtTU1RJQzloZFZvR0p0TnFueGJ2SFdrRlVtdDBadHpaZFRtQkpwbnNkblB5SDc1MkUwQ3JlQTRuUXp2LWdETlNGa1pkS1dyXzNkSV9xUGh1M1RNRU02MlNWRURzZlFHUVY5LWpSUXZaSk5hV3FWLTN4T2FQNkE?oc=5",
+      "published_at": "2026-12-28T16:00:17+09:00"
+    },
+    {
+      "category": "패딩·아우터",
+      "title": "올겨울 남성들 패딩 대신 ‘이 옷’ 샀다 - 이뉴스투데이",
+      "summary": "올겨울 남성들 패딩 대신 ‘이 옷’ 샀다 이뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NU0VnUFRLNXFwZUU5QWFHUlJ6eHNiS2RacnNRZEszTzBsSVRhZGJQa2swaDBkUndvMS1WZW5IaDFSbldPakIwVWhhRlJNaTZiWW1Gd25vTzlSZzNlcVpvcTR4ekQ4TUJIZzNpYTFQZ1TSAXRBVV95cUxNdUdqZHZvd1VfN3dCcGhGUUZNbFRLZ3BpdWgwVmN0c2RaRnRXTGZqUTJ3b3RJMHI3N2RjZnR2OFR0V1E4TU9aV1ZQbm04Q0FUS2dfbFhLWURGQU9PUzB5WV9lTXRfRTVET1NpcEZuYXpuLXZNeA?oc=5",
+      "published_at": "2026-12-28T16:00:00+09:00"
+    },
+    {
+      "category": "테니스",
+      "title": "경상국립대 ATP 수료생들, 발전기금 2000만 원 기탁 - 국제뉴스",
+      "summary": "경상국립대 ATP 수료생들, 발전기금 2000만 원 기탁 국제뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EdEx0WVhXek80MTZHSFhwM0RpMV9EM3NWTC1JNEVjRXljMC1nQ2VrTmoxdXl1Wkw5Vkd4UG1nWm9CWGJVTXZwSzlUMTFGcU9vRmFmMmNDdE8zby1ydTlYQVNjbHVtbU1tNjZvWFRR?oc=5",
+      "published_at": "2026-12-28T15:53:24+09:00"
+    },
+    {
+      "category": "패딩·아우터",
+      "title": "수지, 시크함 한 스푼·포근함 두 스푼…겨울 올블랙 룩으로 완성한 독보적 분위기 - 스포츠월드",
+      "summary": "수지, 시크함 한 스푼·포근함 두 스푼…겨울 올블랙 룩으로 완성한 독보적 분위기 스포츠월드",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GdEt6T1VxM0g2bVlYVWFmdVFRU1dVN3ZfZ1duMm5FdWZtVWRKR1ByYzNhOXcwUFdVSnFqZjdqbm5XakExOHp2dkM2RHp4bDJSejhvVjNPUWVyWkFtWFNQaWZn?oc=5",
+      "published_at": "2026-12-28T15:50:11+09:00"
     },
     {
       "category": "패션·유통",
-      "title": "성탄 연휴 한파에 실내로…백화점·쇼핑몰, 방문객·매출 급증 - 연합뉴스",
-      "summary": "성탄 연휴 한파에 실내로…백화점·쇼핑몰, 방문객·매출 급증 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42ZWFNMDBqdTlmb3dyandaSVBYNndUYnI2SGpFMzJkM3JpX3BPbjZnV3lxVUdicmFUVmEtWEc5dGYtYWcxcC1RWUk0YktHa1l5a1FaajhiQ2hwVjTSAWBBVV95cUxPaHBWemszY2tMSnZLa1N0c0FFb1Y4X2FPYVNOZDYzVUwxY2Fld21RNnlnbnpEcERKSHdJNFJHYUJzTmlzQjFIN3hVSEJpaEFrN1ExTV9jckJhSVdCdU9jdUk?oc=5",
-      "date": "2026-12-28T14:56:54+09:00"
+      "title": "정지선 현대백화점그룹 회장 배우자·자녀, 현대그린푸드 지분 일부 매각 - 매일일보",
+      "summary": "정지선 현대백화점그룹 회장 배우자·자녀, 현대그린푸드 지분 일부 매각 매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PcTc2OVNVSnViSlZwZXAtLWg0ZkJaV3Byakctd0k3RDJzZWdINWhyalNGZ1VXUVB1OHNSbUowbkRfai1pbEhmVDRhZlhmV2lLLXFSYy1aMkZUSUVRZW5UN2Rsb1Q?oc=5",
+      "published_at": "2026-12-28T15:42:14+09:00"
+    },
+    {
+      "category": "패딩·아우터",
+      "title": "두꺼운 패딩 대신 무스탕…지오지아, ‘페이크 무스탕 자켓’ 판매량 303% 늘어 - 열린뉴스통신",
+      "summary": "두꺼운 패딩 대신 무스탕…지오지아, ‘페이크 무스탕 자켓’ 판매량 303% 늘어 열린뉴스통신",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQQlFtMGkyUzdVSUNndElFUzczUjB2d3FjWUEyZzNFeU5zQjVVWFk3QzBhRHVNWXhhV0hLLTRiTFNIRzh5aVVSMEdmWWZvWFJnUU9hVmJhYzgtLVFFUk1LNGhjbXRyQQ?oc=5",
+      "published_at": "2026-12-28T15:35:50+09:00"
+    },
+    {
+      "category": "국내야구",
+      "title": "‘야구 잘하는 것만으론 부족해’ 日 프로야구, 스프링캠프에 개그맨 코치 부른다?…이유가 기발하다 - 머니투데이",
+      "summary": "‘야구 잘하는 것만으론 부족해’ 日 프로야구, 스프링캠프에 개그맨 코치 부른다?…이유가 기발하다 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HSGlITzRYZWZtcWJCUFBwWjd6d195emFnRGxjbUEwMWlGTHU0Vk9MRnBuOEFtQ25tTUg5NlltblVwSU5FTjNZbEZvdHlFMVhzeEFrblZxd1RWTmkxNnNCMlpKWGhxNmNMSXfSAW9BVV95cUxOZzA3Y09XbXd0MENWTy1WOEJtOVVneExwX2lORnlJb0otOXRlMU9Hc21tbWN6R2VNU205XzhpT1hfdmFMMUFoZGFxcGhsR1BoelEyRDJuR29OUnpUOXdSR3Qxc0ltTlU0QU9tbHpxRlU?oc=5",
+      "published_at": "2026-12-28T15:30:00+09:00"
+    },
+    {
+      "category": "국내야구",
+      "title": "‘야구 잘하는 것만으론 부족해’ 日 프로야구, 스프링캠프에 개그맨 코치 부른다?…이유가 기발하다 - OSEN",
+      "summary": "‘야구 잘하는 것만으론 부족해’ 日 프로야구, 스프링캠프에 개그맨 코치 부른다?…이유가 기발하다 OSEN",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MNXRQeUNwcVJhWE1kTmYtS01NdjBFd29zSWJqbkI2dUNfWFF3T0lTczI5bTJyQnJjTVEtS01aRjN6OV9DTWVKajNkV2w5dkhIa3JCTw?oc=5",
+      "published_at": "2026-12-28T15:30:00+09:00"
+    },
+    {
+      "category": "국내 명품",
+      "title": "세금 안 내고 명품·귀금속…고액 체납자 21명 가택수색 - 법치뉴스",
+      "summary": "세금 안 내고 명품·귀금속…고액 체납자 21명 가택수색 법치뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hRThEbTEyNWNNRWRUSldWQTFEc21LREUwWEtQeE9ueUt4c2FGcVZYcnpNeU5zWV94XzM2eTZheGo3T2RsZTRib3VSRF9fNDVQeW1UNW9GMkZUbDFKLWJOY0JPY29oUdIBaEFVX3lxTE0yVlJCX1JTaG15TWZ2TXZZRE1Sdk1rYml4WGRucFkzLXFNc0RHVDA2ZlZXMk1EVHRTVnZaSXB1RVo1aWRZV2N3ZFJvQ3BRMWk1cTgxeFIwajFLcl9aelp4djhjOS1qSmlw?oc=5",
+      "published_at": "2026-12-28T15:28:37+09:00"
+    },
+    {
+      "category": "패딩·아우터",
+      "title": "네파, 신년 겨울 산행용 '레이어링 시스템' 및 트레킹화 라인업 공개 - 디스커버리뉴스(DISCOVERYNEWS)",
+      "summary": "네파, 신년 겨울 산행용 '레이어링 시스템' 및 트레킹화 라인업 공개 디스커버리뉴스(DISCOVERYNEWS)",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE85bm9UcmtUSGpyOGJHMnI3QjdWOEotaDhSZDctbnVGVmFnOUxsXzZDWFNtMGs5OGFNenRMMWZhdHNoMFVuckNWanh4VFJfTFg2dzUzX1daTGNCUDJWUnl1Wm55dlI0Y20wajAzS1dFWExnZw?oc=5",
+      "published_at": "2026-12-28T15:23:31+09:00"
+    },
+    {
+      "category": "국내야구",
+      "title": "스프링캠프보다 독한 ‘1박 2일’ 윈터캠프···프로야구 선수 특집에 웃음은 ‘퍼펙트게임’ - 스포츠경향",
+      "summary": "스프링캠프보다 독한 ‘1박 2일’ 윈터캠프···프로야구 선수 특집에 웃음은 ‘퍼펙트게임’ 스포츠경향",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12T0l0Zl9CazlCdU1EXzc4WHdocnV2Y1ZrLWM5bllJN3RhSHJQUkRSQVdnZHgwanoxXzYxS0Q4MzVESjZfTmhhc1liaXZYb3ZTeTdhNmliM3o3UGEtdVHSAWNBVV95cUxPZ0QzZElsYWxzYUpoQzJWdXVGYVRtOHdwM0ZwUkRrY211SGpXNDQyMERTTVgya2NLWTBYMnRmd0RXRlplczFGdGllTzF5bVBUR2F6bmNkMU15TVRhYmRSaWFjazg?oc=5",
+      "published_at": "2026-12-28T15:18:00+09:00"
+    },
+    {
+      "category": "테니스",
+      "title": "경상국립대 ATP 수료생들, 발전기금 2,000만 원 기탁 - 경남경제",
+      "summary": "경상국립대 ATP 수료생들, 발전기금 2,000만 원 기탁 경남경제",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IdFFOVUp5Z2tNSFdSdWhNVUlSejB2QVRFcXNvYVgyOXVybGZqU0x0MmVFeEpJaTZPWFBpT3lua0xoR2xhMl9BVWctYnBGZkl3dE00ODkyZ2M0LTNBcTh4alA1ZFZad9IBaEFVX3lxTE8xaFl1dWpGZnVyRzItbDAzVWFCaFVud2NRRDNBbkFjRHhUTms3c0diUUE2VUtjckxQdXNDUlk0bEE5QmFxZ3FwU2hTa284M1ZXbmw3QlhxV25HMkdaUjRRdW1tWFBERFFy?oc=5",
+      "published_at": "2026-12-28T15:13:09+09:00"
     },
     {
       "category": "패션·유통",
       "title": "노매뉴얼 김주현 대표 “독창적 콘셉트로 니치 마켓 공략, 글로벌 성장 열쇠는 IP” - 한국섬유신문",
       "summary": "노매뉴얼 김주현 대표 “독창적 콘셉트로 니치 마켓 공략, 글로벌 성장 열쇠는 IP” 한국섬유신문",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VYWV5WVVHMm9tLVB5OHplQ2MyMUFUc0lRR1EtZ0ZydUdZNTFDMmNNQXFQaTFaX3NmRlBrS3pYbXZjUDZIMTlrMmg5M1JRQjNHaWpWSG1GeWFiR2tLVjR5ZFVwbHhSZXM?oc=5",
-      "date": "2026-12-28T14:52:32+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "\"내년 반도체만 좋다\"...철강·석화·자동차·건설 기상도 '흐림' - 논객닷컴",
-      "summary": "\"내년 반도체만 좋다\"...철강·석화·자동차·건설 기상도 '흐림' 논객닷컴",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BMjNsZWhLWGJmcXU2UDVNSVp5QkEzaGpIQ3E5ejVkTGx3UzJlU2g1cFpKSGxjYzFFTGVuUVVxMmN4OHFLRWxtMjVRa0xvSk55a1B5OUl2MHdCZ191TmZDSG9Cc1g4cG0t?oc=5",
-      "date": "2026-12-28T14:46:12+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "스탠드오일·폴뉴아, K가방 수출 강세 타고 글로벌 성장판 넓힌다 - 한국섬유신문",
-      "summary": "스탠드오일·폴뉴아, K가방 수출 강세 타고 글로벌 성장판 넓힌다 한국섬유신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xY1p0RFE0NlVtVG5jRm1QbzNhT2w1M2hnOEh3OVUyZS1GVW85UDE0QkFsMjBueks2WW1nTzBuWnVEdXBSTk5TVFZwa2Z0MXk1WHdyNXFsNHE4Zkt1ZGh6TFZUNTc4bWs?oc=5",
-      "date": "2026-12-28T14:41:15+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "정용진 신세계 회장 “주주 친화 기업, AI로 사업 재설계” - 인더뉴스",
-      "summary": "정용진 신세계 회장 “주주 친화 기업, AI로 사업 재설계” 인더뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xS2FENTNBdzdGTHBrU3pES3FSUGJPdXFyUEYybGtVS19nYXR3RVliallXSFNlVk50TV82VHh2dmZMbWxINDlTeXJJSmtFaGpCTWM4UzhOSUJWeENvQTRDMDVnT04?oc=5",
-      "date": "2026-12-28T14:40:08+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "몽클레르, 잠실 에비뉴엘 매장 재단장…국내 백화점 최대 규모 - 뷰어스",
-      "summary": "몽클레르, 잠실 에비뉴엘 매장 재단장…국내 백화점 최대 규모 뷰어스",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HQk9Hc01wOVE2blFOcFdHN1ZJeHZkUk9pcUFFNHFvMEJNdXhMcWh5X1ZGSms4VU1pbWxrNkNLTGdXWU5XSF9IUjJfZDhhRVZXNDFHUWVYN3A?oc=5",
-      "date": "2026-12-28T14:38:51+09:00"
-    },
-    {
-      "category": "패딩·아우터",
-      "title": "몽클레르, 에비뉴엘 월드타워점 새 단장…컬렉션 확대 - 비건뉴스",
-      "summary": "몽클레르, 에비뉴엘 월드타워점 새 단장…컬렉션 확대 비건뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sMklBb0t2dnNicGFjY1lfb1h3bFdPOXJWeFRHbzY3U0VnUVVpSmVWcW5YelpOQldiRWV1WXVoYzM4MXVkWGtTdEdoTmZJbTB5YnlQa3IwUGFlOE1sd0hMNzhWWEQzQQ?oc=5",
-      "date": "2026-12-28T14:35:21+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "몽클레르, 국내 백화점 최대 규모 부티크로 잠실 매장 새단장 - 시선뉴스",
-      "summary": "몽클레르, 국내 백화점 최대 규모 부티크로 잠실 매장 새단장 시선뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZVUtSTG41Q1ZVUW5Gem9qekNYWXdGTkVlbFh6anhSVG5USUVHNDktZVRKb1VsT2ltSW1qWWFfMGlzMlhBUzdJTTRBTXo3NHdkTnBWQVJaZEQ4djljMTBtdnZsQVE1RzVQMVFmbDd30gFyQVVfeXFMTlliME5sWTZhc2tIb282S0hPS01UQmQyTThSQkJOT1RkZzl4ZmtzalR6dmpDNjBNaHkzQ1F4VUpyRGFDTG9PWV9XVlFHMTd1TXZWQnFpWWNmNzRmdndMTDBjYTdkdG9rRVkyd0k2eDNQVGxn?oc=5",
-      "date": "2026-12-28T14:34:45+09:00"
+      "published_at": "2026-12-28T14:52:32+09:00"
     },
     {
       "category": "패션·유통",
       "title": "[2026 유통 결산·전망①] 홈플러스 멈추고 롯데·신세계는 합산 영업익 1조 훌쩍…내년 '장보기' 쟁탈전 - 아주경제",
       "summary": "[2026 유통 결산·전망①] 홈플러스 멈추고 롯데·신세계는 합산 영업익 1조 훌쩍…내년 '장보기' 쟁탈전 아주경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrUEpTdVQ3Mmt6c3JfaFlQS2MwZ0FSYkdiZF9NeHdudndVUkVMMTRTQzBHTW95bWd3U1IydkJtTGstbi1DTHdGejhUTTBqTWdUUnF2YkZtRXpYQQ?oc=5",
-      "date": "2026-12-28T14:28:43+09:00"
+      "published_at": "2026-12-28T14:28:43+09:00"
     },
     {
       "category": "패션·유통",
       "title": "[2026 생활경제 결산-유통] 4조 백화점·셧다운 마트…업태별 극과 극 - 한스경제",
       "summary": "[2026 생활경제 결산-유통] 4조 백화점·셧다운 마트…업태별 극과 극 한스경제",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WZjVuNFFMN1U2c05WUGFZbnBreFc0YlJ0eTgwNnBqZnQzZUFxYmliajhDUXhtWUkzTk9hZGV2cUFGN1ZJUmlYYV9kSGFjMHFEOXM1TGtRckJBZUJJTW5pRUh2cVBLdjBGQ1ow0gFvQVVfeXFMTTN0TUZQMVctTVZhbmE5OG9jOEN2SV9UQlZZZ2VDX0lldGVhWXU4clhXMzFhUzVTVXczSzBWYkNPMGxqa2F3ZnpKcWVFQjJ1MFM4aFN1NnV3aXRsaGVRUWtGTDNRQmVDY3hsZk5NWWxV?oc=5",
-      "date": "2026-12-28T14:23:14+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "한국섬유개발연구원 김성만 원장 “AI 제조혁신소재 경쟁력으로 K-섬유 새 성장동력 만들 것” - 한국섬유신문",
-      "summary": "한국섬유개발연구원 김성만 원장 “AI 제조혁신소재 경쟁력으로 K-섬유 새 성장동력 만들 것” 한국섬유신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKZkxXN3E4MENXLW5ESlNJel8tLU13cG9VRUk3SUFrSHNqdHduR2tNNzVLRlNjWS1WNVVpMVBlMDY4Z296QzJreWFocmhWTW41NjdZV1k4Z1lsNnVIMk1HUnRYdjZyNXdm?oc=5",
-      "date": "2026-12-28T14:22:00+09:00"
+      "published_at": "2026-12-28T14:23:14+09:00"
     },
     {
       "category": "패션·유통",
       "title": "[2026 유통 결산] 백화점 10.7% 뛰고 대형마트 6.1% 뒷걸음…엇갈린 오프라인 성적표 - 더트래커",
       "summary": "[2026 유통 결산] 백화점 10.7% 뛰고 대형마트 6.1% 뒷걸음…엇갈린 오프라인 성적표 더트래커",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UZFVYV2xVMTJMYjdRcHFJVXZfOTVsQllNR0F4Uk1lZ2YzOWstM1FTZEVwS1VZNWtRYnY2MXpNNmdaazNybW1yb1lWR2NDYmQyMDBsMmhTa3o?oc=5",
-      "date": "2026-12-28T14:21:58+09:00"
+      "published_at": "2026-12-28T14:21:58+09:00"
+    },
+    {
+      "category": "국내야구",
+      "title": "삼성 라이온즈의 숨은 과제 두 가지, 포수와 외야수 - 매일신문",
+      "summary": "삼성 라이온즈의 숨은 과제 두 가지, 포수와 외야수 매일신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tQW55MXVMYllQZTZMQ194TzlQZW5uMjk5V0ZFMXp3VUQyekhHZmp1eEh4aEhzVFNMNmlHYm9ZVEV4cDNLeHRNZHJjSGlDc1pZUHJob1Y2SlZnTlQ0TEtRSlpB?oc=5",
+      "published_at": "2026-12-28T14:20:40+09:00"
+    },
+    {
+      "category": "국내야구",
+      "title": "프로야구 NC, 우완 투수 제이크 우드포드 영입…총액 90만 달러 - 뉴스1",
+      "summary": "프로야구 NC, 우완 투수 제이크 우드포드 영입…총액 90만 달러 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16ZzhhTldCWUY0X2cyWEFPSDh4TGFHYXhES1VITlF0bUEydGU1T1ZHT1Y5U3FBcE5xYVpzMUZOdk5xMmU5QjAweF9FNGtyN3VPdXZfTnVZQQ?oc=5",
+      "published_at": "2026-12-28T14:19:40+09:00"
+    },
+    {
+      "category": "패딩·아우터",
+      "title": "지오지아, 무스탕 재킷 판매량 303% 증가…직장인 수요 견인 - 한국섬유신문",
+      "summary": "지오지아, 무스탕 재킷 판매량 303% 증가…직장인 수요 견인 한국섬유신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lMF9uLWwzTUdTOERxaFB6aEh2R2MzdTNGTDIwcHdkWmpyLU9hQU8yczhaeEd2T0hYTm10V0toSl9MQ0tvcFVjaGd2cUdnZU9RZkY1aUVHbnBhNnd0RU1ST3dieWdXVEJ1?oc=5",
+      "published_at": "2026-12-28T14:18:44+09:00"
     },
     {
       "category": "패션·유통",
       "title": "[특별기획·상하이 르포] K패션, 중국 핵심 상권의 주류로 올라서다 - 한국섬유신문",
       "summary": "[특별기획·상하이 르포] K패션, 중국 핵심 상권의 주류로 올라서다 한국섬유신문",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yS0NWb2FWdy1xeDAwWjBlMnUyYkpZSFpKdG9qeXFKaUVkMTVJWmN3UUl0aEVuOU1UQmQzcm41aGtaZU96akJ2Tm0zSDd4NlVnOHpDOWpUcEdzNTdrSy1LemhjeWdlaDQ?oc=5",
-      "date": "2026-12-28T14:17:09+09:00"
+      "published_at": "2026-12-28T14:17:09+09:00"
     },
     {
-      "category": "패션·유통",
-      "title": "내년 산업 양극화 심화...반도체만 '맑음', 자동차·철강·석화 등 주력산업 대부분 '흐림' - 생생비즈플러스",
-      "summary": "내년 산업 양극화 심화...반도체만 '맑음', 자동차·철강·석화 등 주력산업 대부분 '흐림' 생생비즈플러스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtS0dzSjRFUVpZN0U1Nm81eUJ1YW5GQ2JZcXg1bmtVSE9oTHJ6enFUQlpwWXhHcmlfM3Voc1M1MV9DWEx4VkRYU3dDNi15S0Q1ckNSZlZzVDFrT0ZQQWcxTUZQX1JFSDNrNlRNRA?oc=5",
-      "date": "2026-12-28T14:12:07+09:00"
-    },
-    {
-      "category": "패딩·아우터",
-      "title": "몽클레르, 잠실에 62평 규모 부티크…국내 백화점 입점 매장 중 최대 - 스타패션",
-      "summary": "몽클레르, 잠실에 62평 규모 부티크…국내 백화점 입점 매장 중 최대 스타패션",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6T3lfcWw4dFBMa1NvV01GVU12OXFFTnYtOHZ1bk5MNmFVWVBodTNtZmU2ekQ0Mzh6RFNqTVdFc2xnR3A3NVlXRTUxVzJvZUdhR2E4M3FPSFRtUHRMTXVj?oc=5",
-      "date": "2026-12-28T14:12:00+09:00"
+      "category": "테니스",
+      "title": "인천에 뜬 테니스 슈퍼스타들…'19세 신성' 안드레예바가 평정 - 조이뉴스24",
+      "summary": "인천에 뜬 테니스 슈퍼스타들…'19세 신성' 안드레예바가 평정 조이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UZEZvN0U2bFBFUnpWaU5LMVgwbTBvWmR5WjRCQlpjTl8wR1g5bUVEM2NScEhjNk56Y2lMRWFKUElRQlVHdFJkRVk1NUw5OUE?oc=5",
+      "published_at": "2026-12-28T14:10:00+09:00"
     },
     {
       "category": "패딩·아우터",
-      "title": "지오지아, 페이크 무스탕 재킷 11월 말까지 판매 303% 증가 - 컨슈머타임스",
-      "summary": "지오지아, 페이크 무스탕 재킷 11월 말까지 판매 303% 증가 컨슈머타임스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3OUpCbmlXb0JvbU52SXp3OHdudXE2RldjMUZPamw3M2JjbTlqb1RLWHlyTG9yZzFhVXNLWVVrOFRmMlBoRWxhdlNhclRTV2Z6UGdSZ2R5aGZYZUJSOVRxNWRSWlFZLXBLNlE?oc=5",
-      "date": "2026-12-28T14:11:41+09:00"
-    },
-    {
-      "category": "패딩·아우터",
-      "title": "네파, 신년 해맞이 산행 위한 '레이어링 의류·겨울 트레킹화' 제안 - 컨슈머타임스",
-      "summary": "네파, 신년 해맞이 산행 위한 '레이어링 의류·겨울 트레킹화' 제안 컨슈머타임스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sVXRjelJJR1M0ZUVFMFhVOFEtME13NXJYMm9QZTd1RXRCelZkNm9Bc1Bmc0cwWVBRQjR4ZU45dUxvQlJwSjhNeXQwV1JqSlhCVnFoMUxGN0oyaGR1blpMbHhacWpMT2x3R0E?oc=5",
-      "date": "2026-12-28T14:11:41+09:00"
+      "title": "지오지아, 무스탕 자켓 판매량 303%↑..겨울 남성 아우터 공략 - 브레이크뉴스",
+      "summary": "지오지아, 무스탕 자켓 판매량 303%↑..겨울 남성 아우터 공략 브레이크뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE93Zk1TaURIZWxjZFlSMjgySDVQcVl0OWtpQWR0QTl3Nl8zak5Md0pyX3JLQlpwblJlQUFkMXlxeXlsUQ?oc=5",
+      "published_at": "2026-12-28T14:09:00+09:00"
     },
     {
       "category": "패션·유통",
       "title": "더후, 새해 한정판 3종에 한국 전통 길상 문양 담아 - 한국섬유신문",
       "summary": "더후, 새해 한정판 3종에 한국 전통 길상 문양 담아 한국섬유신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGM0h6VEVTMm1SVzNNMWc0SV9nQk1aLVB2SS10ZVY0WmR5cy1UUkdTQmZmMmpvc2trVFp5dTJORXkyYVFCZlUzNEJWV3FnUVZTRFVsU2pXTm13R01XY1BGV08xZGxQeGs?oc=5",
-      "date": "2026-12-28T14:03:13+09:00"
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83VjMwaTEyYkxmWlRwTm9oSEliN0FPeU9YQ3l4THRLTmc2Snh5aFJKX3RDa2Q3YmhYN0ExZDZIMk1mQTZOMVB1YlFyNnV5NjVESWY3M0c4Y2RoZHBVMVVWOXpJelJmTEta?oc=5",
+      "published_at": "2026-12-28T14:03:13+09:00"
+    },
+    {
+      "category": "패딩·아우터",
+      "title": "“정장에도 청바지에도 찰떡?”…요즘 남성들 두꺼운 패딩 대신 ‘이 옷’ 입는다 - 매일경제",
+      "summary": "“정장에도 청바지에도 찰떡?”…요즘 남성들 두꺼운 패딩 대신 ‘이 옷’ 입는다 매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vUzB0bURyOHZxQjF2dDFjb2RuWFpja210UTg4ekFsZ1dha1IwZzN5cTBuVEZKWDFHcE81WVVfRm5USGgxMkxtOWp2anAyWC0xSFc5RjV3?oc=5",
+      "published_at": "2026-12-28T13:55:41+09:00"
     },
     {
       "category": "패션·유통",
       "title": "[결산] 굿바이 2026년! 패션엔 선정 국내 패션시장 강타한 핫뉴스 TOP 10 - 패션엔",
       "summary": "[결산] 굿바이 2026년! 패션엔 선정 국내 패션시장 강타한 핫뉴스 TOP 10 패션엔",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mX3J1cXNsZTRoS1FiakQtQXNNTEZOUEpHVkhQRVhsVFRZbUdFSVdUbkpmYTlfR3FGc21HRXA5QktYMG1hRm9ZYUVVV3JnWS02NC1rcHlHZnZlZHllelloU25pd2hlRlY5Y3ItNF9YT1pIeGRiakxV?oc=5",
-      "date": "2026-12-28T13:54:13+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "내년 산업기상도, 반도체만 '맑음'···자동차·석화·철강 등 '흐림' - 서울파이낸스",
-      "summary": "내년 산업기상도, 반도체만 '맑음'···자동차·석화·철강 등 '흐림' 서울파이낸스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4YWhNOFJIeTAwQmRnZFpPRnB6SmJNV2RFQ25JSG94MFQzQ19mbHJvTm45YXI1bmJ5bkFxdUx1c3Yya3BiV3M0MlZBTjdEc2t1N1Z1OVJRb21PTU15QlFYVlZHYlJ6cDFmY3c?oc=5",
-      "date": "2026-12-28T13:43:03+09:00"
+      "published_at": "2026-12-28T13:54:13+09:00"
     },
     {
       "category": "국내야구",
-      "title": "‘삼성 역사상 유일한 20홈런 유격수’ KBO에서만 6년을 활약한 장수 외국인 타자, 삼성 틸슨 브리또(KBO) - Naver Blog",
-      "summary": "‘삼성 역사상 유일한 20홈런 유격수’ KBO에서만 6년을 활약한 장수 외국인 타자, 삼성 틸슨 브리또(KBO) Naver Blog",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSR3Z1QUJfVDRpVm54M2dYUkFhN1g2ekNZNmtUMEgzOHc1RzVYUXNBWDVhaFRFT3JMUTZUcHB5ZW1LTldmd2Nna0g2Q3FVa1lhVS13XzUxam5ENFd4?oc=5",
-      "date": "2026-12-28T12:53:30+09:00"
+      "title": "[프로야구] NC, 2027시즌 코칭스태프 구성 완료…김재율·윤해진 코치 영입 - 뉴스핌",
+      "summary": "[프로야구] NC, 2027시즌 코칭스태프 구성 완료…김재율·윤해진 코치 영입 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXbkhTa1RyYnh0ZU9nOXZYS01HQUJmQlVtMnBYRnYzeWpQT0F1V3BpTU1sQWMyamdLdk5JalNncG9JZEgxdzBHUDhqb2R4U25ORVBtbHlxcE9rNmhY?oc=5",
+      "published_at": "2026-12-28T13:51:00+09:00"
+    },
+    {
+      "category": "국내 명품",
+      "title": "필웨이, 2026 중고명품 거래 동향 발표…전체 거래 절반 이상이 중고 - 시선뉴스",
+      "summary": "필웨이, 2026 중고명품 거래 동향 발표…전체 거래 절반 이상이 중고 시선뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwT05faVNuQkNWT3hta2ZqeW1LWUg3OWdwSFFiWmRuRWh2c1pZcm9lNjk4UEVqb2NCWFRKa3JlQXFwbkdYTnFCZGU1czF6ME1FdkdFeF9EVm42eDdaamNZX2JydWQ3S3hSR0duc0Jn0gFyQVVfeXFMT0xfZzl5cUctSEhsa3o3eDVJWGdUSjRJbjFuVmxpU0hMRUROZ1EyS0VXYWFhRS1xejJTTDVOd1A3ZHAta1ZZQ3N6ekFRNTFmd1hLZEJsTlNEZmZKLU1uNzJUN240cUVkemxITmpDS0duMHJn?oc=5",
+      "published_at": "2026-12-28T13:43:32+09:00"
+    },
+    {
+      "category": "국내야구",
+      "title": "구위는 좋았는데 부상 때문에...KBO서 2년 ERA 3.67 후 퇴출 좌완, LAA와 마이너 계약 - 스포츠조선",
+      "summary": "구위는 좋았는데 부상 때문에...KBO서 2년 ERA 3.67 후 퇴출 좌완, LAA와 마이너 계약 스포츠조선",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4dVVhall3SWRYNWFIdEY0Rjk5YkxVT1J1V3hzUjhCQ3puSnZTV3dSemlDc0czemIzYzhlZDRzeXBvai1ldlprcVdpZzBERGlrSS1fNXhrdGtHX0YtbWQ3S1JtUW03bFNFbVZFN0VOLXFlcXVVb2Rsd1VfMVhfQQ?oc=5",
+      "published_at": "2026-12-28T13:24:31+09:00"
+    },
+    {
+      "category": "국내야구",
+      "title": "박민·박지훈까지, 유틸리티 부자 LG의 구상은 [프로야구] - www.newsq.co.kr",
+      "summary": "박민·박지훈까지, 유틸리티 부자 LG의 구상은 [프로야구] www.newsq.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fOURRUHJZUGVMUkhXSHQ0YVRMVmxuRkk4VFhhMDRsWWYtcllJbjNnVGhONkREN29UT2Naejh4T0R2R3RjVnNEc0lNRURmS2JPai1BVFQ0WFVjZmZzVUhLZUJfczl3VWozcGc?oc=5",
+      "published_at": "2026-12-28T13:21:01+09:00"
+    },
+    {
+      "category": "패션·유통",
+      "title": "현장 파고든 AI…유통업계, 새해엔 활용 범위 더 넓힌다 - 지디넷코리아",
+      "summary": "현장 파고든 AI…유통업계, 새해엔 활용 범위 더 넓힌다 지디넷코리아",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTNGlKNEZzZ2lSMW9KWHh5aXVpRlhEdGJReTJxbmdYaGdSSTlTTUg2WjdPV2pOLXRfcFpsX015cW5NTVV4N0Q5NFl1ZmdMcmtrQmhHNU93?oc=5",
+      "published_at": "2026-12-28T13:07:47+09:00"
     },
     {
       "category": "국내야구",
       "title": "'또 타이거스행' KBO 35홈런 위즈덤 日 도전, 美도 조명...\"韓에서도 높은 삼진율, 마이너 계약만 제의 받았을 것\" - 머니투데이",
       "summary": "'또 타이거스행' KBO 35홈런 위즈덤 日 도전, 美도 조명...\"韓에서도 높은 삼진율, 마이너 계약만 제의 받았을 것\" 머니투데이",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5neV85cFIyZXlNeE1yZGJJZnBfb1NiMXQtakkxNHIwQ2tUQklLQ0taN0c5dzdpeDR1akpmakU3c3JhbzVZbWVpUkw3aF80MmRHY1E4ZmdSQkZyakJ4WlhTbmdxN21VMUdfWHfSAW9BVV95cUxNWldjdllpMnZxZ2RWcHlfOGw2WS1fd0ZqRGt6UEtZd3poUkJZbV9UNUI2bkZUNkpDQ1hqRl9ydnBCZElQdXlzY1prUnJIZ2piZE9tc2lCTEJNd0pIV2RYem01YkxCelhaR01kVjdTTEU?oc=5",
-      "date": "2026-12-28T12:51:17+09:00"
+      "published_at": "2026-12-28T12:51:17+09:00"
     },
     {
-      "category": "패션·유통",
-      "title": "정미년 산업기상도…'S.H.E.E.P' 뜨고 철강·석화 주춤 - 머니투데이",
-      "summary": "정미년 산업기상도…'S.H.E.E.P' 뜨고 철강·석화 주춤 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KS1l4Y0FPVGRHNUZCTzUxSm5fazdXWGlYT2tIYW1qTlZSUTVRRk5oV01iOG9PZkl5aE1qMExQQU5ucjB3dk9RNHRIa0Z1N1pHMnQ5TjdOY2s1cXJwQ21QeHV5XzFWa3NkOVdNX9IBckFVX3lxTE4zSkllOFBYejI3dW1WQlNpZDgtZWktblBkVmt1X0tqYTVtZFJ1dmF5dk9uaVJmcnVLblZRYWx6RmFhWm9PQnhDNmJuV25qeVhHSzZFcXlPX2Y0VU5XeERyNWZKVVBvdFp3S0JYekQ0b0ZFdw?oc=5",
-      "date": "2026-12-28T12:40:58+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "내년 산업 기상도, 반도체만 '맑음'…철강·석유화학 4년째 '흐림' - 싱글리스트",
-      "summary": "내년 산업 기상도, 반도체만 '맑음'…철강·석유화학 4년째 '흐림' 싱글리스트",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sX2FGUDUxRUEyVHpKYVREN1hobTRfbzA1ZGV4WXltTkxsR2JRb1UxRndPQmVvenFTTHE2alMtVGdaU1VqVkJKaHFOdmtfY0VxVXFGeTY3bjM0VE1sYlVzZE1ZeVI0Zw?oc=5",
-      "date": "2026-12-28T12:39:47+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "대한상의, 2027년 산업 기상도 발표...반도체만 ‘맑음’·6개 업종 ‘흐림’ - CWN",
-      "summary": "대한상의, 2027년 산업 기상도 발표...반도체만 ‘맑음’·6개 업종 ‘흐림’ CWN",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BbkltcHJ0OXV3emVUSnJiWnpUWWtVcWpuMzF4Sm5QWUdybzhLeUNnVnpuMFBQRmt3MmJQdzROYjM1YXJHaVczb3lobVZCaWFEaXFqZVNTdnJ1dlYySTZGZzVR?oc=5",
-      "date": "2026-12-28T12:24:57+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "‘재생 면타월’ GR 인증 품목 낙점 - TIN뉴스",
-      "summary": "‘재생 면타월’ GR 인증 품목 낙점 TIN뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBSbVN1NVB6dEJ1NWptdnhaQWpaN2Z5QS1Yb0FzczRhdy1jOERFRDV1QmlPT1o4XzlsWXhscllrVWZwbTQ4?oc=5",
-      "date": "2026-12-28T12:24:00+09:00"
-    },
-    {
-      "category": "패션·유통",
+      "category": "국내 명품",
       "title": "[라이프스타일 뉴스클리핑] 2026년 12월 28일(월): 명품 들여오던 백화점, K패션 수출 창구로…더현대 도쿄 매장 석 달 만에 목표 30% 초과 - 시사N라이프",
       "summary": "[라이프스타일 뉴스클리핑] 2026년 12월 28일(월): 명품 들여오던 백화점, K패션 수출 창구로…더현대 도쿄 매장 석 달 만에 목표 30% 초과 시사N라이프",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5d0szR1Z5MWJMQWxvSG9LOWZVTjRWSERLNkNRXzMweVZIVlBYaml0c3hSSG9WTHFta1gxcERaVU9uanBhY285Q0RmWWt0SzVn?oc=5",
-      "date": "2026-12-28T12:17:09+09:00"
+      "published_at": "2026-12-28T12:17:09+09:00"
     },
     {
-      "category": "패딩·아우터",
-      "title": "'추위 기다렸다' 스노우피크어패럴, '헤비다운' 라인업 총출동 - 패션비즈",
-      "summary": "'추위 기다렸다' 스노우피크어패럴, '헤비다운' 라인업 총출동 패션비즈",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKUG43bUpESnVrNmRuQVFmTlVSUFh2RFIyN2hKX01USlJnOXRhcE1jWmUxekYwU0J6TFRyeXVkcU41Zjk4OEh2eThYbHVIU0t3?oc=5",
-      "date": "2026-12-28T12:04:54+09:00"
+      "category": "국내야구",
+      "title": "프로야구 NC, 김재율·윤해진 코치 합류…외야 육성은 김강민 - 연합뉴스",
+      "summary": "프로야구 NC, 김재율·윤해진 코치 합류…외야 육성은 김강민 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3QTk2NlFSMkluR2FOTFJST1djSmJfQzdYYVJQSGpxT3hRb3ZEeVFzS1A1RHVvRVhyWEhGRFZWeVdzaUVKbTNxZmN2YWVHYlI5WTJXMmxkd1ZvZDjSAWBBVV95cUxOalFkNndua3llaUJKSksxeGEzNldSLWNCbjBENlJ5eXdCbE5MTlRCMDF1a21jQXVkYlNvZ2FNYlZERDEtak0tYUViZ2VpaHpmSWk4WUl0MFNlbll4QUpPYUo?oc=5",
+      "published_at": "2026-12-28T12:16:25+09:00"
     },
     {
-      "category": "패션·유통",
-      "title": "내년 산업 기상도, 반도체만 맑음…철강·석화 4년째 흐림 - 연합뉴스",
-      "summary": "내년 산업 기상도, 반도체만 맑음…철강·석화 4년째 흐림 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUC1KNVNZYjRSOGplemc3SXVWM0ttUU40QXI5Z2F5TjNocG80Z0xIc1BmLVpGNUtlUENtQmVjRVUwS1pHdnhacno4VWFiclMwekxFU29vLUZRQnc?oc=5",
-      "date": "2026-12-28T12:00:11+09:00"
+      "category": "국내야구",
+      "title": "프로야구 NC, 2027시즌 코치진 확정…김강민·김재율 등 영입 - 뉴스1",
+      "summary": "프로야구 NC, 2027시즌 코치진 확정…김강민·김재율 등 영입 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qMnh2eEVvREF2ZnV3SlNVdERrUlY1d1lPQnd1eDl5WlVYUW9WQlp1c2Z0ZGlPYzViTi0xMlRVcGhTY0pkMTRpLVhuclBzV2hRc3N3NkhMZw?oc=5",
+      "published_at": "2026-12-28T12:01:22+09:00"
     },
     {
-      "category": "패션·유통",
-      "title": "대한상의 “내년 반도체·조선 호조…車·철강·기계는 수출 역성장 우려” - 이데일리",
-      "summary": "대한상의 “내년 반도체·조선 호조…車·철강·기계는 수출 역성장 우려” 이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUxwb1Y5djRicnJOZHNlM3g0VDNPdFNUczlXWUowMzF1Sk9QVWtNWG95OFlTM1pVb2h2Y1lEVlk0akRaakF0NS1DTTVtTEVrVEltS1VOSTZWMVJyd05MVFV1LTQ3emxTYjh2M0pkeVJOclNlV25GNDdwMWhqQTlGbQ?oc=5",
-      "date": "2026-12-28T12:00:04+09:00"
+      "category": "국내 명품",
+      "title": "\"1~2주마다 사요\"…Z세대 달라진 소비에 들썩이는 유통업계 - 한국경제",
+      "summary": "\"1~2주마다 사요\"…Z세대 달라진 소비에 들썩이는 유통업계 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoaTB5b0FpN1loNGpwcEhFLWRRMXU3VnJmOTZhVm53MWw0dHdXM0IwZk9vc1I5Mm1YbkQ5QXVrSkhEMi1CdEkwQ3ZDQW95TGVxYXNaMjFoNTJYUQ?oc=5",
+      "published_at": "2026-12-28T12:00:04+09:00"
     },
     {
-      "category": "패션·유통",
-      "title": "2027년 '羊의 해' \"S.H.E.E.P. 산업에 볕 든다\" - 파이낸셜신문",
-      "summary": "2027년 '羊의 해' \"S.H.E.E.P. 산업에 볕 든다\" 파이낸셜신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tbGJGM2FnOElaYURFZlN1OFRmLTJ4UVhsdGFLRGVqd3dFMER6MEo5SkFnV0ZicDc2YVk0M2RKd0N5WEdFOVdXTTYtdThzLVkweFBqYWhweGQwY0VRN0NSR3c2TFFpM1hmdllN?oc=5",
-      "date": "2026-12-28T12:00:00+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "\"2027년 산업기상도 '희비'…반도체 맑고 철강·車 흐림\" - 글로벌이코노믹",
-      "summary": "\"2027년 산업기상도 '희비'…반도체 맑고 철강·車 흐림\" 글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN0VaTGdseFVrcnNDRERsVEZGWEhvTnY1VklKM0pnYW9McXRYUkhWdDVTYU9VRGtoLWFDVmlEUXoxdmxQUU9vVi1vaFpLYU0xcjJHbkdBcHlSYlhrLTBmeWJKLVBtUEY5dDVWMllUc01hcmp5c29Velg2VTZMWlRQdlp2Sjc?oc=5",
-      "date": "2026-12-28T12:00:00+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "내년 산업기상도 반도체만 ‘맑음’…자동차·철강은 먹구름 - 한스경제",
-      "summary": "내년 산업기상도 반도체만 ‘맑음’…자동차·철강은 먹구름 한스경제",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xSURJVmV5MXVBSC00Zk8xUTdWM1preDZOTDg0Q1AyeEpLeGFQaGt4V2RVeW03azNqOWItT2RsQWFTMGlnTkFraXNWWlhxLWJ5VmFEREgxZDlDZW1VN3Fsc0hCaDZjYzBPTEtr0gFvQVVfeXFMTUYxUG9HYjhsTGpncXVJZ2VZVDl4YzBuU3RadF81bk50bW1aRV9OU09vcVRfZ1daMGhMRW9xeTQ4ZzY5ME0yZkUybWlsRzVDQlF5cUtoT3JKay1PRHRpZ19za1dBbUJHenZOM05hNFJN?oc=5",
-      "date": "2026-12-28T12:00:00+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "대한상의, 2027년 산업기상도…반도체 ‘맑음’, 자동차·철강·건설 ‘흐림’ - 이코노뉴스",
-      "summary": "대한상의, 2027년 산업기상도…반도체 ‘맑음’, 자동차·철강·건설 ‘흐림’ 이코노뉴스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBUlA3UTNMOTRjZnU3TXdUbVRzcTB4aGJDVE92VTBzVS1haTBTOThMNXZCOXFJSTBzMkQ3aDZWcmNzWGFjc1NkTFRjUlJiN3pPRE85V25CdGQzVm1mcWhmbkxsU0xSVGwyalIzTHA5TQ?oc=5",
-      "date": "2026-12-28T12:00:00+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "새해 산업기상도…반도체·헬스케어 '맑음' 철강·자동차·석화 '흐림' - 뉴스1",
-      "summary": "새해 산업기상도…반도체·헬스케어 '맑음' 철강·자동차·석화 '흐림' 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oYnZuQ3oybEJaMzVGRGxEN0VEbjIteElyQUhKRGYwR0hKemp3VTNZZUxBSVFNZURqa3JUVnh0X0kyWFgwQmx4N21DVExBaHZISmNhZ0UzMzh5MUY4TzczV1pwRU4?oc=5",
-      "date": "2026-12-28T12:00:00+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "2027년 정미년 산업기상도…AI 훈풍에 반도체 '맑음', 車·철강 '흐림' - 데일리안",
-      "summary": "2027년 정미년 산업기상도…AI 훈풍에 반도체 '맑음', 車·철강 '흐림' 데일리안",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdmpSbVcyTHEtd0hoMjlyVWdMckQtNkwwM3VpTDNVb2doMHZsUmFYYThZYmQ3ak96QWlQME0xdUJYZlNHWC1ub2hRTTRPb1haYks1QjdrZHFCeTRhU2hlYU1LUldjNDN3NnNYZTBsdThtQ2gzcFFzMEFUUkRqY1BLQzVQVExzZFFDTWhzZmlaaVdNRWlzd3ZlQV95Tm9qaFI3aGN3d2lkd1ZXX2JpOVdERXBuaDdYaHk4MWZEV1pIREJKXzNlM1ZRakxzeFRQSkZqdWxfazNLX2VPWTJDMHFmSElKR3FwWXIzREpzNU5B?oc=5",
-      "date": "2026-12-28T12:00:00+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "[심층분석] 올해 20조 쓴 외국인… 기업 매출 지도 바꾸다 - 글로벌에픽",
-      "summary": "[심층분석] 올해 20조 쓴 외국인… 기업 매출 지도 바꾸다 글로벌에픽",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zWFhYdXEwQTRyNkJjNzNVRnRma19YSms0QnNBR0h1bXEtWFlldm50QkhmYnBKYkNLRlhoLTAxdUxvcFlheGlQVDlrWFZRSVV6NzdyLWg0dFkwclhhMm9XSzEzb2NNYkM3aXlzaTZwdXcyUG9ON2dxVlZPNA?oc=5",
-      "date": "2026-12-28T11:58:31+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "정용진 \"승계자 아닌 창업자 자세로 일하겠다\" - 한국경제",
-      "summary": "정용진 \"승계자 아닌 창업자 자세로 일하겠다\" 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FcjRFT2ZJd1NOMFBrb2wzMm14S2RGeFk0ejJEZ2JEX0RIek9YQWVLWlhXY0I0ellRbGtxb0xXS2d5UEZ4N2ZjLUx0OW03QWlLR3lwcW84TEY4Zw?oc=5",
-      "date": "2026-12-28T11:51:46+09:00"
+      "category": "테니스",
+      "title": "19세 안드레예바, 한국서 테니스 여왕 사발렌카 완파... 1만 3000명 앞에서 6억 6000만 원 품었다 - 머니투데이",
+      "summary": "19세 안드레예바, 한국서 테니스 여왕 사발렌카 완파... 1만 3000명 앞에서 6억 6000만 원 품었다 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zMEEwZGpXaHMyXzByVmVhczFQdHdqVEkzUEZtQU85blo0MHBBNTVncmtWM01zUTVtWk1JZUdPZkNQMlI3VnM0THJDN1B1NHVVYk9MMGFkR2RSWVR3NDhweXc3a0w5TGRpZHfSAW9BVV95cUxQMmE2Q2dubHhqcjduRlZvenl1SmV1Tjc2YnJKSGNwN3FocC1LcjYxajd4U0lsbjktMGZtb0dsYzdONzVieFFkU2phLTlfU21QQzJmMmx0TTM0WHRmcUFlNTdOQnowMDRfNWVmdDBIUEk?oc=5",
+      "published_at": "2026-12-28T11:57:44+09:00"
     },
     {
       "category": "패딩·아우터",
       "title": "아웃도어 구스다운 9종, 충전재 품질 ‘합격’…보온성은 제각각 - 한국섬유신문",
       "summary": "아웃도어 구스다운 9종, 충전재 품질 ‘합격’…보온성은 제각각 한국섬유신문",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85YnI0RUdmdmdEcW44TUZBdm4xMzhTUjRoUy05Qk44b2dNek1XTVpVS0RWaXJuNE9PbzE5d0Q3cHNqeElWYS04akhfbFhMNFpERkUtR1dlZUgtUDNSVzR0eUZLQU1XS21J?oc=5",
-      "date": "2026-12-28T11:50:36+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "Endo, 리버풀 재계약 없이 여름 자유 이적… Gladbach 내부 논의 후 입찰 예정 - 懂球帝",
-      "summary": "Endo, 리버풀 재계약 없이 여름 자유 이적… Gladbach 내부 논의 후 입찰 예정 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wZHlsU3FnLVhtM3l3QWhRY3dSRmZRMGl3dU5RZFNwZXBRLWZKc0dWVV9MVkk4cEROT1V4ZWFNSmpFdnRCSDRnaVNzOUF0LWs?oc=5",
-      "date": "2026-12-28T11:47:00+09:00"
+      "published_at": "2026-12-28T11:50:36+09:00"
     },
     {
       "category": "패딩·아우터",
       "title": "발열내의는 아우터로, 다이소는 패션으로 - kmjournal",
       "summary": "발열내의는 아우터로, 다이소는 패션으로 kmjournal",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZUldsUWZVLUphR21kMFJZam8xUVdEMUI4XzdnaGVkMUU2NUhYRWdfNHJrN1g3VVJJTVltV1hScUhhb3Y3NGpzb1F1UzlFUFZXLXFGTm9wZ1JYdXhzeVZTRzc0ZUQ3dGJiamNV?oc=5",
-      "date": "2026-12-28T11:33:03+09:00"
+      "published_at": "2026-12-28T11:33:03+09:00"
     },
     {
       "category": "패션·유통",
-      "title": "조회수 절반이 해외서 터졌다…한국콜마 ODM업계 첫 실버버튼 - 한국경제",
-      "summary": "조회수 절반이 해외서 터졌다…한국콜마 ODM업계 첫 실버버튼 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2Yl9udTJyRHRYdkZSYms5bWlKVTkwWm1COS0zRmZWMVJadlNBYzlQcnRMYVJ3ek5QS0lIcHdwOUpGaFU0RkFKVVZNOVIyZzlRRXhGUUZQT01Ydw?oc=5",
-      "date": "2026-12-28T11:31:02+09:00"
+      "title": "\"고물가에 설 선물도 양극화\"...백화점 3사, 설 선물세트 사전예약 돌입 - 아시아에이",
+      "summary": "\"고물가에 설 선물도 양극화\"...백화점 3사, 설 선물세트 사전예약 돌입 아시아에이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yVFhwNWhBZFFuSU45MzBrQ3pPTDdTcEdrWTdUVlZaTjVBVFI4ekt2dHpvaEhtMk9SWHp2SzhJN1NNZjRqQ2tIZEZHRzBxM0tPaVdsQmcwZHUyRnI0ZEhralZxNWY0RHlxS3fSAW5BVV95cUxOX1o0QXpDZTdITm9EMWNzMnE5MmdqajJmbVdjSXlkNlIzNS1fd0xWRVlxWEdZdmJfSlJVbkk5MlNfYkJKNzdTVjljTTQybXF5aGJ3eFFkRFZvbUh3aEZCWmJqQmQwUUZTYWFNbkJYQQ?oc=5",
+      "published_at": "2026-12-28T11:18:30+09:00"
     },
     {
-      "category": "패션·유통",
-      "title": "대구섬유, 온·오프 연계 마케팅 판로 연다 - TIN뉴스",
-      "summary": "대구섬유, 온·오프 연계 마케팅 판로 연다 TIN뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5OdnQ3OHVkMTEzZENMaXVaMVNaRjRXUXhHdHVNTWNLemlKSzVEenNGWEV5cDVsbXFMMmNVMkhHRDIwY1lm?oc=5",
-      "date": "2026-12-28T11:19:00+09:00"
+      "category": "국내 명품",
+      "title": "글로벌 한식 셰프 키운다…정부, 내년 '수라학교' 5곳 운영 - 서플 뉴스",
+      "summary": "글로벌 한식 셰프 키운다…정부, 내년 '수라학교' 5곳 운영 서플 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQQ05ReXNjTVE3bnRUQmxPTjhOQ1RjSDZ6TjMybjg2LUFITUhXdm5MVEdOb1BFbUJ4WG5nbzNOTTdFR2FRb2tHVGVnclM1NG9pLXlpMEoxYV9lM1dT?oc=5",
+      "published_at": "2026-12-28T11:10:10+09:00"
     },
     {
-      "category": "패딩·아우터",
-      "title": "꽃무늬 치마에 벨벳까지…겨울 패션 다시 클래식으로 - 재경일보",
-      "summary": "꽃무늬 치마에 벨벳까지…겨울 패션 다시 클래식으로 재경일보",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10b05FbUtnYUdSTnVLaGIxUG1ELXByaWNYTUxFbTZxamx0czVWNkFCbmdUNURvUkFWQkpPUXNpZ0hsY1A2b2hRNUFrQQ?oc=5",
-      "date": "2026-12-28T11:03:00+09:00"
+      "category": "테니스",
+      "title": "국기원, 신임 연수부원장(WTA)에 황인식 사범 선임 - 태권도타임즈",
+      "summary": "국기원, 신임 연수부원장(WTA)에 황인식 사범 선임 태권도타임즈",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wUGdZZ0NsaDhnVHN3MGt2Q2F4Wm1XU2g1VF9DX1o2SXdwN3R4MmRZVlM5Ykl2WXRDY0tFaTZoUTVzWkZTazB3WkdjV01TcUV1SHFvOGxEMWs3VGxva2VMUGwtSjBtZTg?oc=5",
+      "published_at": "2026-12-28T11:06:29+09:00"
     },
     {
-      "category": "패션·유통",
-      "title": "[유통소식] 롯데百 부산본점 앞 ‘코리아그랜드세일’ 팝업 外 - 브릿지경제",
-      "summary": "[유통소식] 롯데百 부산본점 앞 ‘코리아그랜드세일’ 팝업 外 브릿지경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Pc3ZpM05PSUNqVVk4SU5NOUkxNkxrbFl4NTI2U0lQUk9fYTlxT3JMeVNTZ291OGhsdEVDUE9NU3JIVVFOaUQ4UDFiVVdMUGJObDlyZVRQZjBCQQ?oc=5",
-      "date": "2026-12-28T10:52:00+09:00"
+      "category": "국내 명품",
+      "title": "명품시계 플랫폼 바이버, 누적 거래액 5000억 원 달성… 18개국 판매 확대 - 서울신문",
+      "summary": "명품시계 플랫폼 바이버, 누적 거래액 5000억 원 달성… 18개국 판매 확대 서울신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00M1I2OU5WcGg5NDZwamJCdk1fd3F2NDRQaTcyVWxPWkVySEhuNVVRcVlUYm5yVk92cWhLbkNZSDJ0cnNvSVY5SVV5dXo0LU12YjFWN3hkRXZDNjlWVmpnRVpLV2t4U3NzaFFka2Zrcw?oc=5",
+      "published_at": "2026-12-28T11:03:51+09:00"
     },
     {
       "category": "국내야구",
       "title": "KBO 스타 8인 '1박 2일' 출격…나성범·박재현 활약 눈길 - 데일리스포츠한국",
       "summary": "KBO 스타 8인 '1박 2일' 출격…나성범·박재현 활약 눈길 데일리스포츠한국",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KX0FmaXZCdDR2RVFUa00xby1aT3hpMkRBZkRtS29iUGdSdW16ZXB3aUNqYUZxR1Bla0hoeDVRTm5tZkxuanBESXJJSkJQenliQ3FpRGJySkhHc0J1VTdWNnNFcFQyUnI2SzZEWFoycXZKNUhOb0Vub1BIUdIBf0FVX3lxTE1wLTNySjJDRkZmSWFFVEhIejUtX0VIcklvVkJpQ00yQzI0ZUtQRW5STmFrd1ZCMnJjRENvVTZhWVdld1NseVI4TmlrMTVfS3Nfa2pRWHQ3dEdpbXZNaFZyUjJTM0tWNzcwX1liRGNObHV5bTVlcTVScTlLd3hEaUE?oc=5",
-      "date": "2026-12-28T10:51:00+09:00"
+      "published_at": "2026-12-28T10:51:00+09:00"
     },
     {
-      "category": "패션·유통",
-      "title": "신세계 정용진 \"진정한 주주 친화 기업으로 거듭나야\" - www.ebn.co.kr",
-      "summary": "신세계 정용진 \"진정한 주주 친화 기업으로 거듭나야\" www.ebn.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RTkZrS1NDbDZKOFB4WFZEd1E5TjVBbUpyYTNaV2tfXzh2UVgwa1dNekxnSFEtcG9QVzdPMWlyUXhfcmotaldfN0JOVXpQZHY0eWx2Y2xMUHNST3RnU2pNR3pmVHFZM1pZ?oc=5",
-      "date": "2026-12-28T10:46:37+09:00"
+      "category": "국내야구",
+      "title": "[AI 그래픽 뉴스] 2027 KBO 삼성라이온즈 FA 승인 선수 및 계약 현황 - 경북매일",
+      "summary": "[AI 그래픽 뉴스] 2027 KBO 삼성라이온즈 FA 승인 선수 및 계약 현황 경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HWWJjMEdMTDU0MjRrcmhaU0pzM3VtM2ZNRWdCd0R2eDdiVl9Cam1ZMmhuQUNqUWlCcjhKbGgwRVNGbTBMeDFfbS1CTlllWmJEeW9aZl9VUWs4UQ?oc=5",
+      "published_at": "2026-12-28T10:50:00+09:00"
     },
     {
       "category": "패션·유통",
       "title": "정용진 신세계그룹 회장 \"창업자 자세로\"…AI·글로벌 콘텐츠로 유통 본업 강화 - 소비자가 만드는 신문",
       "summary": "정용진 신세계그룹 회장 \"창업자 자세로\"…AI·글로벌 콘텐츠로 유통 본업 강화 소비자가 만드는 신문",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UYjlMdlc3WlE2c0p5SV80clJLWjFzUmdGRUpvcXVENWdzUHlDbEk4N0hUNjEtQXlOdW5JdTR6ZVRsSGRXTWRRcHVGWmd3WTVLZG9XTEdVbFVmYnlhSnRhZnRxTkdYNmZJVGJ2TmRLTldwQzA?oc=5",
-      "date": "2026-12-28T10:44:09+09:00"
+      "published_at": "2026-12-28T10:44:09+09:00"
     },
     {
       "category": "패션·유통",
       "title": "오프라인 유통망 재편…'선택과 집중' 나선 SPA 브랜드 - 신아일보",
       "summary": "오프라인 유통망 재편…'선택과 집중' 나선 SPA 브랜드 신아일보",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mNERQRnZsNGRHdmxnaS1tT3NqUTRqQTRXM1ZOZGtzam5oZ0NPOUlibWRNZkRsN1U5c0FJTlNsZHJOcm03LXhaMG9iUkZQTm8ycUZ2WkhncVdJWkRaLUlVWUlJR1hvd3BPZDItRWRqb2o?oc=5",
-      "date": "2026-12-28T10:40:55+09:00"
+      "published_at": "2026-12-28T10:40:55+09:00"
+    },
+    {
+      "category": "테니스",
+      "title": "다시 태어난대도 고독한 도전자로… 크리스탈, 빛나는 안녕 [장수정 인터뷰 - ③] - 테니스코리아",
+      "summary": "다시 태어난대도 고독한 도전자로… 크리스탈, 빛나는 안녕 [장수정 인터뷰 - ③] 테니스코리아",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1teEZWdHh0US1jUzZUSFhRQUROSDl3Y19HY0VkWDlsd2NjWEE2ZERmV0pmaWo3ejhaZlBPZHlSZ0ZhQUlYLUp0WlpFZEFZTjhSRnFUWFM5cTRGTVdyQmRWSnExbjdNQ0I2T2c?oc=5",
+      "published_at": "2026-12-28T10:32:33+09:00"
+    },
+    {
+      "category": "패션·유통",
+      "title": "\"고맙고 또 고맙다\"…정용진 신세계 회장, 백화점·이마트 성과에 화답 - 위키리크스한국",
+      "summary": "\"고맙고 또 고맙다\"…정용진 신세계 회장, 백화점·이마트 성과에 화답 위키리크스한국",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JV0RuVkc0UFpES2JyTFJGMElvckk0M2pPTVhSdHhHd2ZORXNBN0tWSzRZeHRmTFVDWTEyZ21QR2FPTG9YQnpEOE5VSGJnSkpjc2hlVy1jWV85alZLcFdEUEcyVk1HcXJELS1LWW9ZRjU?oc=5",
+      "published_at": "2026-12-28T10:30:05+09:00"
     },
     {
       "category": "패션·유통",
       "title": "'승계자 아닌 창업자' 선언한 정용진…신세계의 다음 10년이 달라진다 - 테크M",
       "summary": "'승계자 아닌 창업자' 선언한 정용진…신세계의 다음 10년이 달라진다 테크M",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvelFxLU0xSEdIOG1Yd2oyeTJjX0JHQWZYV1BrWG9QaHV4SHVTNlRCckZKS1BkdjBPaFdrYTlsbkRLNXhobnRGUUtwcXpvb2VkeGluRnFoMXBLTENxSVN3TTNBWnQ0QdIBakFVX3lxTE5kRG5Nb1ljdkhOZWc5Ykd6Mmhvc2thd2FYLV9hZmw5OHB6bm0xV2pHRTBuZzl5SDBKX1ZxbmxQa0psUHhJNW8wS0x6V1QtM3NobnhyM01JenFnM1k2YmdNMzBrdFNpeWhld2c?oc=5",
-      "date": "2026-12-28T10:29:43+09:00"
+      "published_at": "2026-12-28T10:29:43+09:00"
     },
     {
       "category": "패션·유통",
-      "title": "섬산련, 글로벌 환경규제 대응 역량 높인다 - Fashion Insight",
-      "summary": "섬산련, 글로벌 환경규제 대응 역량 높인다 Fashion Insight",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42Q3BaZlctbjluc0UtSjB3dHhUUmR5MG9vYzRqYzNERDVTX1BMV1FBTnVDaDNpc0VaVjBYY0NiLXR2c0tWMWZJY2RlX2phTmZGTVNWYnB3?oc=5",
-      "date": "2026-12-28T10:23:29+09:00"
+      "title": "[유통] 롯데아울렛 김해점, 새해 '럭키7 페스타'…110개 브랜드 최대 30% 추가 할인 - 리뷰타임스",
+      "summary": "[유통] 롯데아울렛 김해점, 새해 '럭키7 페스타'…110개 브랜드 최대 30% 추가 할인 리뷰타임스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92TlJMY3ctN2x4ZGZXaTZlLXdEaXBWUXNTdlBwTmkyNFdxaWstY1J2NkdfMFFuT1hQN09oOEZFVkg4NUh0X3lKUUhVUXRnTGgyLWpMVU1ZV0F3LS1aaENOajFBZkF0RC1reDdoZTlHaHk?oc=5",
+      "published_at": "2026-12-28T10:22:55+09:00"
+    },
+    {
+      "category": "국내 명품",
+      "title": "베트남 주요 도시 명품 브랜드 임대료…하노이 연 9.6% 상승 - 씬짜오베트남",
+      "summary": "베트남 주요 도시 명품 브랜드 임대료…하노이 연 9.6% 상승 씬짜오베트남",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xYWJXM2hvVGE0SmVHdUl4c2dTdTNacWEzbXZkbXB1RkdEZHBMWERMazJFT2w3aWVKdVV2TTFzdk94ZzA4RE41Qw?oc=5",
+      "published_at": "2026-12-28T10:21:40+09:00"
     },
     {
       "category": "패션·유통",
-      "title": "[신년사] 정용진 신세계 회장, \"AI로 새로운 성장 동력 찾는다\" - 오늘경제",
-      "summary": "[신년사] 정용진 신세계 회장, \"AI로 새로운 성장 동력 찾는다\" 오늘경제",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1obzBzVHN6YjI0OW1hS1ZrMEdvQllCLTFFbTZtLXA0RkgzaHc4SFJFWFFYZnVRUTFNTTdMNHpRTmZFNzQ4M1hibzUwZGlWM3dUSDR6Nm1SYWtEbms2R0tILWRlcW1Iby0tSFpMUGh1TE5Jc0E?oc=5",
-      "date": "2026-12-28T10:10:35+09:00"
+      "title": "[테크M 이슈] 크리스마스 끝나자마자 '설 전쟁'…백화점 3사, 최대 60% 할인 승부수 - 테크M",
+      "summary": "[테크M 이슈] 크리스마스 끝나자마자 '설 전쟁'…백화점 3사, 최대 60% 할인 승부수 테크M",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13dmNMWHpqVmZjek9IOG81WldrR1lhRnRWVVhBLTh3QnpreHRRdXhmNzhBLVFjMFdMVUgtSno0WnZ6YUk3SXQxSWN0ZEVIZ3hKdWxiSkszNjkzcFpzTkRyQzVXczdrd9IBakFVX3lxTE1XeFRnMzMtcXlyaEFpTVhWbGhyYWlOSGRaMnM1WlBFVkhOdjN6V3kwUHBLRWtzbDVBYTdDLVhsNkN6N3BiVzNMWHlJX0FLcVZrSXNhNjBiNkxaenhwWU56ekF5MzRPQkE0eGc?oc=5",
+      "published_at": "2026-12-28T10:19:56+09:00"
+    },
+    {
+      "category": "국내야구",
+      "title": "한·미·일 프로야구 최다 우승자는 누구…나가시마·왕정치 13회 공동 1위 - 뉴시안",
+      "summary": "한·미·일 프로야구 최다 우승자는 누구…나가시마·왕정치 13회 공동 1위 뉴시안",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GMXpBRmVIY3lXY0xWLUd0VHJQLTE3ZWJ3cWt1WTNfMWZBakxIYzI1YVl2a1NoM3Bvb0JNcnBwSG9IbmZrOTF3amdNVC02V2laSlB6azZhTTFtUWxxYWxPdzVyTkNfWkhjTl96OQ?oc=5",
+      "published_at": "2026-12-28T10:09:44+09:00"
     },
     {
       "category": "패딩·아우터",
       "title": "“패딩 대신 무스탕”…지오지아, 페이크 무스탕 자켓으로 겨울 남성복 공략 - 뉴스로드",
       "summary": "“패딩 대신 무스탕”…지오지아, 페이크 무스탕 자켓으로 겨울 남성복 공략 뉴스로드",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1neVBockxCUFFNMXhITGZGajA2TG1lR2FZbURMRENBS1BpMHVDWGstcEc4VHJZT2xNUWx6S3lpS21sUTZZdVgyLTFycTQ4WWNMTjFlQWZaZ0hGNVlEc3dSdkRLZnMtS0NsSU5J0gFvQVVfeXFMTWw5Ym5LZk5OV3RRbXZPbG05N1JvclFPbHg1LUYxWV9FdUpjekhrbnhGUnJ4YjJ3TE9zWjFZWW1sRE55dC14UGZZMkI2eUpsc1F0YXlTejFaY3RucU9LMFdpbkZTVWlYdmwyUlh5S0Jj?oc=5",
-      "date": "2026-12-28T10:00:00+09:00"
+      "published_at": "2026-12-28T10:00:00+09:00"
     },
     {
-      "category": "패션·유통",
-      "title": "불꽃·레이저로 물드는 명동···롯데百, 신년 축제 개최 - 서울파이낸스",
-      "summary": "불꽃·레이저로 물드는 명동···롯데百, 신년 축제 개최 서울파이낸스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jajBSMm01Ykd4dGFydUI1S0tyRW9IN0t2NlJLbHNXdXR4NHF1Uzl4eDNfbF9NeHVVVW5Jd0tFU2FJclppd09yQk1FYVRfenRsajNnYldCM25RM1ZFeEYxSjFES3N1ejFnRnc?oc=5",
-      "date": "2026-12-28T09:48:30+09:00"
+      "category": "패딩·아우터",
+      "title": "겨울 남성 아우터로 무스탕 인기…지오지아 제품 판매량 303% 증가 - 중앙이코노미뉴스",
+      "summary": "겨울 남성 아우터로 무스탕 인기…지오지아 제품 판매량 303% 증가 중앙이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RS3hOSlZJdGxLbVRaSi02YWNDV3NLOHlpTVdTTVY2b184cHZ6b0oyUnIwRG1aWnZLdGI5NkxrMjAxZzVqV2UwLUdXTnVjVWNBVWpNQVphZkduOXQ1SWJBOWI4dFE2RmtSSE05YUNHNkJOQQ?oc=5",
+      "published_at": "2026-12-28T10:00:00+09:00"
     },
     {
-      "category": "패션·유통",
-      "title": "[유통갤러리] CJ올리브영, '올영라이브' 연평균 87% 성장 外 - 뷰어스",
-      "summary": "[유통갤러리] CJ올리브영, '올영라이브' 연평균 87% 성장 外 뷰어스",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBodldWWkVkSHBCNDhNczNPaUlEY0FxdWt5Wm9CVmYzaElBcVBsRTdjNkMzcFBWbTIyaHRqak1VZTRxSWIxa0FCa2EyTjIxVmc5QTZ6Zkg4N3Q?oc=5",
-      "date": "2026-12-28T09:48:26+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "정용진 신세계 회장 “진정한 주주 친화 기업으로 거듭나자” [신년사] - 뷰어스",
-      "summary": "정용진 신세계 회장 “진정한 주주 친화 기업으로 거듭나자” [신년사] 뷰어스",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40ZlgwNDFoQWthZ29wQVcybUZqd0lmRlViemR2QkxHM19EQzllS2otMUFOV25hSGdCLVN4M0ZJd2c2U3ZXOFhrbnRBR3pfS3d6VVdvNjI2MUg?oc=5",
-      "date": "2026-12-28T09:47:49+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "신세계 정용진 “진정한 주주 친화 기업으로 거듭날 것” - 파이낸셜투데이",
-      "summary": "신세계 정용진 “진정한 주주 친화 기업으로 거듭날 것” 파이낸셜투데이",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xb3hfQm9YUmFISjhoc1kwSjFEMm1leC1nQ0k1ZnJBNEUyakFiUkZuUFNJdW92YzNHdXJaNGs0cHNtNG0yLS00Nm43OGcyUDJhRFY4WEZnUWE5NlBaZUlId1daSk81N1pLSTNB0gFuQVVfeXFMTkVob1VjdnNaWi00NFZBNEtQTl9IM3ZNNlpoeXh0bDdzTUhacXZfOGdkM1pqd2VnbkhiUnFURjQ5ekwwdmVmTlRtdi1ocVRrNXYzNEd6c28wN3UwOWltaXR0RnNsLWJtR3Y1QUZ3dEE?oc=5",
-      "date": "2026-12-28T09:41:31+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "백화점업계 ‘2027년 설 선물세트 예약 판매’ 진행 - 여성소비자신문",
-      "summary": "백화점업계 ‘2027년 설 선물세트 예약 판매’ 진행 여성소비자신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pTEFmcmZqMW16R2pnanNHQms4YXFyV0ZPWXlhTFdXUnpFMmJDdElzeDA5TzJVT0FYdWdzU25vVlhnaHdxR2dkOHVXUkhBZG5LOC15R3FJQXRQbGtvQXIzSXBXWG04ZDQ?oc=5",
-      "date": "2026-12-28T09:37:54+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "[2027 유통업 전망] 소비 양극화 속 수익성 경쟁…AI로 재편되는 유통시장 - 파이낸셜포스트",
-      "summary": "[2027 유통업 전망] 소비 양극화 속 수익성 경쟁…AI로 재편되는 유통시장 파이낸셜포스트",
+      "category": "국내 명품",
+      "title": "[2027 유통업 전망] 소비 양극화 속 수익성 경쟁…AI 업고 탈바꿈 - 파이낸셜포스트",
+      "summary": "[2027 유통업 전망] 소비 양극화 속 수익성 경쟁…AI 업고 탈바꿈 파이낸셜포스트",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OSUxSdk1iSWVwVVZzZkI3SDFSNkpIX3ZoZS1sRllSZEo0Um8ycm9VZldpandrRUhXeWQ1N0ZNa3J3WVhGNTNUYkIwTHZEVXJGMzF3VE9qQlc5dG1Sa2pMcDZyam02RUlsVlZNYW5WVHRVVXZl?oc=5",
-      "date": "2026-12-28T09:30:24+09:00"
+      "published_at": "2026-12-28T09:30:24+09:00"
     },
     {
-      "category": "패션·유통",
-      "title": "우드포드 리저브, 주요 바 美위스키 3위→조니워커, '볼트' 롯데百 공급 - 싱글리스트",
-      "summary": "우드포드 리저브, 주요 바 美위스키 3위→조니워커, '볼트' 롯데百 공급 싱글리스트",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUdWI3Y0hlU1VZdDBQQk0ycWdlQWppNEZZZlNETDNmVEowUkhBbFdxLWo2bENjS2lMSnc4SHZ1LU9lUWgyZDZ3N1N6cjVyWGFzWXRPTkJ2bDgxSVJZdTk5LU44M1pmUQ?oc=5",
-      "date": "2026-12-28T09:27:23+09:00"
+      "category": "국내 명품",
+      "title": "필웨이, 2026 중고명품 결산 발표···전체 거래의 54.3%가 중고명품 - 이넷뉴스",
+      "summary": "필웨이, 2026 중고명품 결산 발표···전체 거래의 54.3%가 중고명품 이넷뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwUHEyLVdGQk5uNVBVY0F5OHBBTmlnekF3S1Y5bTc4ZzhwT1BzQmctUEx1alJra0ZMUUF0blVERFMtUEN1QWl4U2JOenE0T0ZlNmg4VmlaQjQySENzMy1sOUNLcTZSY1oxLTlVTNIBcEFVX3lxTE5yMk9lQm5JcWJzZy1uOGMyNDZsMVZrTFBSUHlkTEszWWdaS0FJVEdGV1JZNnctS294MkFmRk5INXZiN2dZTFM5b1p1WjAwcWdQdl93VUdWRUd0eVZLaGczT0tTNkxJeEREc0otUzh6bUo?oc=5",
+      "published_at": "2026-12-28T09:25:09+09:00"
     },
     {
       "category": "국내야구",
       "title": "‘1박 2일’ KBO 현역 선수 8명 출연…야구 미션 대결 펼첬다! - 시사투데이",
       "summary": "‘1박 2일’ KBO 현역 선수 8명 출연…야구 미션 대결 펼첬다! 시사투데이",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLR3ZHUXdEZThNa0Z2aFNoaThuMm41NVNNR2NHM2d6bnF3c3hWa0FBeTFkaHVwcGFON2Q2dTFWUDFORzJZSl94TDJucy01SEthbXpsbjd0NWpOODVk0gFXQVVfeXFMTk1URENDLU92NDFoblZMWDhCWmRsYmg1Wk9aTE9GRHBoM2hJRTNrWDZqak9XWU15Mnhxb21sNElwUTQxU0VWUGhFR2FoYTdQQlBjY1EyRDl3?oc=5",
-      "date": "2026-12-28T09:24:57+09:00"
+      "published_at": "2026-12-28T09:24:57+09:00"
+    },
+    {
+      "category": "국내야구",
+      "title": "프로야구 LG, 박동원 보상선수로 두산 내야수 박지훈 지명 - 한스경제",
+      "summary": "프로야구 LG, 박동원 보상선수로 두산 내야수 박지훈 지명 한스경제",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yQXRDRVBnd1F2bFFMREFJOHBBTWJLdnh2OWNobzFvVV9oV1hJRHNqT1dmOEtfOWpKLXhUVENUaWFCcWJQYndGa2E1RXotR3lqam9iblJwdms5alV5X1IxRUlLWEZ5OHNNUVNj0gFvQVVfeXFMUFI4VnZKWUhxZ0hkNElBckpielRJRTE4M1FWeWFGRElQWDVFQUVxWm9oTUV0dDdXZm55N0RUSUR6VlRLc09wNW9idjlBaEUzX0dDOVh3S2U3bHRNMjRQZlc5TmdwdFlfS0U5VUx3cVpV?oc=5",
+      "published_at": "2026-12-28T09:24:39+09:00"
+    },
+    {
+      "category": "테니스",
+      "title": "‘이동국 쌍둥이딸’ 재시·재아, 이젠 셀럽…연프 출연에 테니스 빅매치 초대까지[Oh!쎈 이슈] - 조선일보",
+      "summary": "‘이동국 쌍둥이딸’ 재시·재아, 이젠 셀럽…연프 출연에 테니스 빅매치 초대까지[Oh!쎈 이슈] 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORTB6cEllZWVka0hQQXJIdEpGdzRUeFNvWC1qUldUa1N1WGo2SkZZSUZrOGEzcjhiVGEtODVZaUktbG9VbEVYYmI4U21ZV3JDSUZuRnFLQm8tdFE3VGlBTU1Ia0QzNjNJZjBqNFJ4ZDRadHFIN3dsdzJPQUE2OHd1ZklHdC1qMjR4dzJaSW1LVQ?oc=5",
+      "published_at": "2026-12-28T09:19:00+09:00"
+    },
+    {
+      "category": "테니스",
+      "title": "실업배구에서 프로배구로…한국 V리그는 어떻게 탄생했나 - 테니스피플",
+      "summary": "실업배구에서 프로배구로…한국 V리그는 어떻게 탄생했나 테니스피플",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HVTJmMnhZZkpnM2M5Z2lGaXpBVkFpclZXNUNHS0NQaGpaQk9xWVJuMGNwa2FLdE5DVkZGaTZLaEVTMU5lMGRhcHlTUGZleGhmbkl6ZHdkcWNKSE5nTWk4b3RXMlJsSm55M0FpWA?oc=5",
+      "published_at": "2026-12-28T09:15:03+09:00"
     },
     {
       "category": "패딩·아우터",
-      "title": "네파, 신년 산행 ‘레이어링’ 제안 - 한국섬유신문",
-      "summary": "네파, 신년 산행 ‘레이어링’ 제안 한국섬유신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zWS1RdWt2aEVXWTRwc01LU2I1OGRjQjlsTnZnQ3NPUC1UdmZRaFZpbm8xdlRmZmRmbTU4MjQwbC1EVlFIWDVVMkZnTWNfRzJZbWRDb1loaEc5LUxDR2cyMUxPYVB6VWhN?oc=5",
-      "date": "2026-12-28T09:23:51+09:00"
+      "title": "패딩 대신 무스탕…지오지아, 겨울 재킷 판매량 303% 증가 - 이투데이",
+      "summary": "패딩 대신 무스탕…지오지아, 겨울 재킷 판매량 303% 증가 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yc0JZQ0Qtb1B3TFRuT240M0RBbUVMNG4tYWJBT2hRdHJrdXQ1a2lJbl96alNncV9rYm5sWV9OYWh1emZ0S05BbFhTaUxNTVJMR1JVeQ?oc=5",
+      "published_at": "2026-12-28T09:14:00+09:00"
     },
     {
-      "category": "패션·유통",
-      "title": "정용진 신세계그룹 회장 신년사 “승계자 아닌 창업자 자세로 일하겠다” - 싱글리스트",
-      "summary": "정용진 신세계그룹 회장 신년사 “승계자 아닌 창업자 자세로 일하겠다” 싱글리스트",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83dTBQMGtuNHRkbHI2Yk13akdJNlp0VlpsTXBvcDZLU2xPUTYzMFZlUElNMFlsdW1aMFlCeHNkbS1QUmZpbXd3a0FKVkR4RllPc3BPS3hXdXQ1UXUtbnhlVzN4S1pUQQ?oc=5",
-      "date": "2026-12-28T09:23:13+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "나인앤컴퍼니, ‘제18회 서울특별시 청소년지도자 대상 제전’ 성료 - 일요시사",
-      "summary": "나인앤컴퍼니, ‘제18회 서울특별시 청소년지도자 대상 제전’ 성료 일요시사",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4cFhSVEFWN2l6LUpvV2dPODRtNWNpYzB4RlVFalVOWGR1X29NYVJpSElyUlNWUlI3V2dpN0JfTUVPYVJyNU01VXREWkJ5eGtmbGNNd003QXdhMFpxaG5zSkJsMVI?oc=5",
-      "date": "2026-12-28T09:16:52+09:00"
+      "category": "패딩·아우터",
+      "title": "데상트골프, 스윙 특화 ‘다운 재킷’으로 겨울 골프도 문제없다 - 레저신문",
+      "summary": "데상트골프, 스윙 특화 ‘다운 재킷’으로 겨울 골프도 문제없다 레저신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hZ2lPWVE0QlFVcUg3OHpuRUtrSUdoYWFMem1Za1Y4WmtLR0VSdjlzVU9YSmN6YVRyYXF1ZWlXbXd4SUtlM3JCRWE1Rjk5U2FGbDQ3MXRadDYzQzNwX2hJS3VwM1VwOHdUVXRhalFpZw?oc=5",
+      "published_at": "2026-12-28T09:10:39+09:00"
     },
     {
       "category": "패션·유통",
       "title": "백화점은 1조 잭팟, 홈플러스는 셧다운…유통가 뒤흔든 1년 [정지은의 유통킥] - 한국경제",
       "summary": "백화점은 1조 잭팟, 홈플러스는 셧다운…유통가 뒤흔든 1년 [정지은의 유통킥] 한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zYmlwdlI2UmN1d05pT3p5V28zcEJybGZIQUlyRWRrekNid25OUnRrQUJyZFpKRjVaa1VBRVBBTU9wRjNyOWFBQWRhLUVySXg1NUY3LWphZjJNdw?oc=5",
-      "date": "2026-12-28T09:00:02+09:00"
+      "published_at": "2026-12-28T09:00:02+09:00"
     },
     {
       "category": "패션·유통",
-      "title": "LF헤지스, 외국인 관광객 사로잡았다...명동 플래그십 외국인 매출 80% 성장 - 팝콘뉴스",
-      "summary": "LF헤지스, 외국인 관광객 사로잡았다...명동 플래그십 외국인 매출 80% 성장 팝콘뉴스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nZmNqSkpaSkxxMnV0R0dHMWU5bmt1aTJnTFNKTkZzcGRIYk1GZGFkV285WWQ4QnhpTHFSc2FTQkp3XzJITUs4UTJNeXZ3eTJDczNMMUpuNjgxcWZaZjhYclVXbTJOZ2YwUkpjYk0wc9IBckFVX3lxTE1tX2tfU3BydFdkSzdsZUh0dmVULWp2Q1Z3TzFBU092MU9VYl82a054TERuMHk3V1pMenNDdEdHd3hRcDNRZHpOYmdDblRWYURiUjZ5bTJxcl9LMDJqS0ZtbjNIM040UFNtVkpmSzZuSFhRUQ?oc=5",
-      "date": "2026-12-28T08:39:22+09:00"
+      "title": "백화점 4조 시대, 마트는 생존 기로…깊어진 소비 양극화 [2026 유통결산] - 이투데이",
+      "summary": "백화점 4조 시대, 마트는 생존 기로…깊어진 소비 양극화 [2026 유통결산] 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOTk9mNGhnWGtmbVJMeER6Y1FhQkRSSFVRQ3BNRlNiNERTVWYzTUExWkVYbEcxMXVzRTF2MDl1MTlZY0NBbFZ0X1RwZmRTcVI4MVBoYw?oc=5",
+      "published_at": "2026-12-28T09:00:00+09:00"
     },
     {
       "category": "패딩·아우터",
       "title": "포근한 겨울에 무스탕 뜬다…지오지아, 판매량 4배 '쑥' - 한국경제",
       "summary": "포근한 겨울에 무스탕 뜬다…지오지아, 판매량 4배 '쑥' 한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YOElsOU4zeDBsTHhtWkVqMXpoYlVoLVc4QUN1d2x6M3pIc1hMNVgzX3hvUGFpQXZPY2pBWGhFRENfWV9mWmFFUWRMSVlGNEZyVzNDRXdBRkRQdw?oc=5",
-      "date": "2026-12-28T08:37:36+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "짐 맡기고 한글 이름 짓고…LF 헤지스의 외국인 공략법 - 뉴시스",
-      "summary": "짐 맡기고 한글 이름 짓고…LF 헤지스의 외국인 공략법 뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uSzJ4VGw3VU1iT1BFS2gwY1BDckdQaFZkTGRqMVN4QlhPSDdHdzJwR1R0ME1ma2RYOXJWb0JVZ2F1LTVQX0JRdUM2Rmh0QlQ1TksxdGEzdEczUS1GQ2J5R9IBeEFVX3lxTE1TaGxZc19nRjVzS0t3SUtRVngyTXpXUnd6M1p5Y253c3FNTXlVWVZHcXI3X1NXT2U2NjdiOWo2Y1Bnc2xVdmdrUTR1X1htRUN6Zlp2Q3ZwaUpXeVZQR3YxS0FmUC1JYjJWTzR0Wk0xbUF0c0FWdWhOdQ?oc=5",
-      "date": "2026-12-28T08:29:34+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "'두산서 방출' 32세 日투수, '끝내' 캐나다 리그로 향한다! \"MLB 파트너리그 전격 입단\" - 머니투데이",
-      "summary": "'두산서 방출' 32세 日투수, '끝내' 캐나다 리그로 향한다! \"MLB 파트너리그 전격 입단\" 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hYXBSeFlCSklVNXZRcTVZSVB2dHlybTBzWWhSMjZ6NVJLT1EtRXpaby12YTBERWVWQy00MWl1aTJGeTVvLW5JQmZSS05sUXhiS0M4dXV3UTZpSnA5N043N3diQ09od3BQSmfSAW9BVV95cUxPNXhZOUxuMWxMTzlaXzk3Tl8wMmxlaWtuc242ek1xSG1PZWo4eU5HTXhtWXVJV2F5Wmw0UThGaENUZ29mdkZyT3JRM0lranVNMkZYSXBjbldMdlJnZENXZ3FmWFpLR2dyMGgzUzNSNHc?oc=5",
-      "date": "2026-12-28T08:13:37+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "'어깨빵→공 패대기 논란' 미국 돌아간 KBO 외인, 다저스 떠나 샌디에이고 이적…송성문과 한솥밥 - OSEN",
-      "summary": "'어깨빵→공 패대기 논란' 미국 돌아간 KBO 외인, 다저스 떠나 샌디에이고 이적…송성문과 한솥밥 OSEN",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nSzQwazlOOTdlckFIUXRVYkNNVHVTWFJucmRSUlJ2QjF4eXpCQ19ZWktpdWtZX29NbGpabjVNX3BtM0ZFQzVmbEVWQWZJMjQ3bUlSdw?oc=5",
-      "date": "2026-12-28T08:10:00+09:00"
+      "published_at": "2026-12-28T08:37:36+09:00"
     },
     {
       "category": "패딩·아우터",
-      "title": "\"오를 땐 가볍게, 정상에선 따뜻하게\"… 네파, 신년 산행 맞춤 '레이어링 시스템' 제안 - 맥스무비",
-      "summary": "\"오를 땐 가볍게, 정상에선 따뜻하게\"… 네파, 신년 산행 맞춤 '레이어링 시스템' 제안 맥스무비",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tRUd1c1NzNjBUWXZ0OVhhcFY2QjNLaUx5aWtXU1VOTXQxaEdqeVlWU0lULVdGVXdiV1lSZ1hNQy1RVGV2S0JoajhNUFFPQ2ZVejZyYW9VeVJKanJpemhqUDdhdjBMRmFhZUdv?oc=5",
-      "date": "2026-12-28T08:02:43+09:00"
+      "title": "폭설·한파에 유통업계 ‘겨울 특수’…난방가전·패딩 수요 급증 - 뉴시안",
+      "summary": "폭설·한파에 유통업계 ‘겨울 특수’…난방가전·패딩 수요 급증 뉴시안",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kVGsyb2pWaUp2MWc5Y09pbFVBWFNsTDBBLUJQVUdVWmxzY2V5UTJiLXVUd1hsWGhuOTZMc09LUXI1aDlER1dKcl9xclBpdXlUSGNsc3U2eUNjT3pxQXBER2tMRVVGQmhQVWFFcA?oc=5",
+      "published_at": "2026-12-28T08:31:29+09:00"
+    },
+    {
+      "category": "패딩·아우터",
+      "title": "구미 여자청소년쉼터에 '새마을산타'… 운동화·패딩 등 150만 원어치 전달 - 베이비뉴스",
+      "summary": "구미 여자청소년쉼터에 '새마을산타'… 운동화·패딩 등 150만 원어치 전달 베이비뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mLUxXSnNXSW43eVZROGt1Z1NPNmhLajlyRUIwekc5blU3bkdrQzhCTURiVlNmRU12VlZGRVc2THhtcFd3V3R0MFlQTXJEanJGUHhPNE9Pd3FQdXBQTmNUU1JGUTZPT2pYZmhUdA?oc=5",
+      "published_at": "2026-12-28T08:14:39+09:00"
+    },
+    {
+      "category": "국내야구",
+      "title": "키움 출신 왼팔 로젠버그, 친정 에인절스와 마이너 계약 - 연합뉴스",
+      "summary": "키움 출신 왼팔 로젠버그, 친정 에인절스와 마이너 계약 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwWWVSeThkQldnZ1lLdE1QZ0ZtMWdlVkxnbU5UZGpzcjR1QXAxR0tpMm9lZHA4djNPMzBCRzBQZ2FtS2JjT2hzNFNURndCaUtiUnM4Z2Zvc2E5bzjSAWBBVV95cUxObExwNHNDUFdYZjBTUDRwcjV2YnY3dDVzQ0hFcnFJMDVHUV9rU1RSTVVBUU5pcGNVOFZXRlR4T2ZVRHczaVlhQkxZMFBhbWM0cVlDRWNwdFFyQW4tOFJuay0?oc=5",
+      "published_at": "2026-12-28T08:00:41+09:00"
     },
     {
       "category": "패션·유통",
       "title": "[아듀 2026] 유통업계, 성장 공식이 바뀌었다…소비 양극화 속 생존 경쟁 - 스마트경제",
       "summary": "[아듀 2026] 유통업계, 성장 공식이 바뀌었다…소비 양극화 속 생존 경쟁 스마트경제",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1za0JLeU5QRzdTaGpSV1E3c0hGSVdWTGRReWFLYWN6UDlDdVpKc2x1Wl9KemxMOV9ZSThRM1BUMURLVUNoTjhlaXNVODhhYXpOQVdjQldKN1VldklKaG9mbVVrRFBSVDJxT3c5S0YwREQ?oc=5",
-      "date": "2026-12-28T08:00:00+09:00"
+      "published_at": "2026-12-28T08:00:00+09:00"
     },
     {
-      "category": "국내야구",
-      "title": "맨유, 선덜랜드전 앞두고 프리미어리그 강등 경쟁 심화 - 懂球帝",
-      "summary": "맨유, 선덜랜드전 앞두고 프리미어리그 강등 경쟁 심화 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Dc3VRd1FkYzB5LVF6Y05KQS1uRElKUHhJcjR0U0V4OWFySnhUMG9EMlFwTkR2aXEzQi1FcFNxLTlqdEJLeDdaMkM2cGZWeTFYVXVtcTc0OA?oc=5",
-      "date": "2026-12-28T07:46:00+09:00"
+      "category": "패딩·아우터",
+      "title": "겨울 패션에 대한 모든 것 ② - 여성조선",
+      "summary": "겨울 패션에 대한 모든 것 ② 여성조선",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02cWoxak5sOWNNcWFHZ1NzQkR3bWpPanUxdndwRFZkdUpJRUJDREdTM3drTXZzQnEzb3IxY1VUX1dXbTJTVDZzUzB2YkJnNzlEeGwtVDBLMGVfT1NqbXQ4cmdIdUoyZFEzZ2fSAW5BVV95cUxQc0hDdkV4NDhyUHVfeTBuTTRwdW1xbEc2RFl3Ym5LTGJ2amxJOVA1VlR0SjA1WElKUEJVd1BreG5wUElOVEhvN0xxVVEzdmd1QXNmTnplYmxDVExjQktfY01fZzV2X3J5MVVfbkRlQQ?oc=5",
+      "published_at": "2026-12-28T08:00:00+09:00"
     },
     {
-      "category": "국내야구",
-      "title": "분데스리가: 풀크루크 \"브레멘에서 스타 부족함 못 느껴\" - 懂球帝",
-      "summary": "분데스리가: 풀크루크 \"브레멘에서 스타 부족함 못 느껴\" 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VMVUwNXNxa1ZEOEdNa2t1dUVIcDU0TFZ5RlJGdXNRell2ckROa1QySktfSzZrblQxY3BXdkxHTURNeWhUaFBWRmNiVEFlOU5NMGVMMC1UOA?oc=5",
-      "date": "2026-12-28T07:29:00+09:00"
+      "category": "테니스",
+      "title": "[김영균 원장의 마디이야기] 테니스 안 쳐도 생기는 테니스엘보 - 공감신문",
+      "summary": "[김영균 원장의 마디이야기] 테니스 안 쳐도 생기는 테니스엘보 공감신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lN0RfTkE4eXl2bkxZcEdCdGNxbHI5T3h3LXZKSmtyYS0weDVISHJSNW9KR0JvN3Z5WkY4bUZMZVIwQi1vNE9Od1pWY3ppZlk4WS1XSEhpSjRoR1V4REFIMGh3czM0Zjlk?oc=5",
+      "published_at": "2026-12-28T08:00:00+09:00"
     },
     {
-      "category": "국내야구",
-      "title": "브라질 세리에A: 브라질 매체: 이아구, 상 파울루 잔류 불발…바히아, 1월 복귀 대기 - 懂球帝",
-      "summary": "브라질 세리에A: 브라질 매체: 이아구, 상 파울루 잔류 불발…바히아, 1월 복귀 대기 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CQnZWd2ZfLUwzaVBzMjhLTWNJekg1RkFQaExwMEdBc3JmVGlITGVnR05jTHlyLXhtOTFHaWJERUd5OFpzVXBmRFd4allEOFRDdVBvSFdmMA?oc=5",
-      "date": "2026-12-28T07:20:00+09:00"
+      "category": "테니스",
+      "title": "'제2의 샤라포바' 19세 테니스 천재 안드레예바, 벤치 옆 거대한 인형의 비밀... \"팬들에게 얼마나 사랑받는지 느낀다\" [인천 현장] - 머니투데이",
+      "summary": "'제2의 샤라포바' 19세 테니스 천재 안드레예바, 벤치 옆 거대한 인형의 비밀... \"팬들에게 얼마나 사랑받는지 느낀다\" [인천 현장] 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVMkhYc1dFWGplVXdydmxyenZoTnBLdlVlRXNjcEI2ZmY3ZTRpMXphSHFzT3U1VnZvOE5mV3A0NWZCeTVjTDktbDJJTEdPUFAxZHlFSFVweHBkektBeGZ5X09ZQnhMakh1MUHSAW9BVV95cUxPR0ZvWElPMXowT211YVA0TzFkYU5yYnZJaGJoMzhsdXE0ZFFuVHhxc2dtS2ZHcGdtMDZueUFNa1lwdEpnSVU0TXlSd29CeHhHb2dWZTZLaDhnSFJQeGdxUHgwYTN2YkJ5MHBjdmZaREk?oc=5",
+      "published_at": "2026-12-28T07:56:09+09:00"
     },
     {
-      "category": "국내야구",
-      "title": "Orlando Pirates 신인 Lawrence Doeseb 남아공 도착, Mofokeng의 Royale Union SG는 6점 차 선두 - 懂球帝",
-      "summary": "Orlando Pirates 신인 Lawrence Doeseb 남아공 도착, Mofokeng의 Royale Union SG는 6점 차 선두 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43NEhBcnpHVUFRV0FSLTJGMXlrVWVGSl9ESGgtdEUwT0JzSGp3NUpTb2tocHl6OUFpVzZyTzBIMEhNNXI4ck9ZS0VzeEM1c2M?oc=5",
-      "date": "2026-12-28T07:18:00+09:00"
+      "category": "테니스",
+      "title": "“국가대표 복식 주장인데 소속팀이 없다”… 남지성이 한국 테니스에 던진 질문 - 테니스피플",
+      "summary": "“국가대표 복식 주장인데 소속팀이 없다”… 남지성이 한국 테니스에 던진 질문 테니스피플",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DREF3U2lRUEVmTDQ1Sm5SYUFCUjYyTjJYanIzM093SG9HVkpXeEJtcjBHQXBsby11NlVkbEsxWUJOVUZnelFWQUlGVm45eDhYSm1qZy1LWHJTMUVHbWVOZk1uOVRsSWtlY1M2Yg?oc=5",
+      "published_at": "2026-12-28T07:10:22+09:00"
     },
     {
-      "category": "국내야구",
-      "title": "Olimpia Milano, 97-96 진땀승으로 2026년 마감… Banchi 감독은 두 번째 테크니컬로 퇴장 - 懂球帝",
-      "summary": "Olimpia Milano, 97-96 진땀승으로 2026년 마감… Banchi 감독은 두 번째 테크니컬로 퇴장 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBNkN4REZUd3ZKVWdFVWlPb2pfUFFsdGdOSTB2V3JaQUVmLWNGMGtVOFhSb19HZWdFYmtWaFlNcHZJOHBNN2hsRWJfQ0hPRkE?oc=5",
-      "date": "2026-12-28T07:18:00+09:00"
+      "category": "테니스",
+      "title": "안드레예바, 상대 전적 3승 4패 열세에도 사발렌카 꺾고 ‘더 식스’ 초대 챔피언 - 위키트리",
+      "summary": "안드레예바, 상대 전적 3승 4패 열세에도 사발렌카 꺾고 ‘더 식스’ 초대 챔피언 위키트리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90Z0d0MVUzcDdYVmRpSnZuSEM4VmRFa3FPU1FlWDFaaERlcUxMeGZaYzlvSnloLUFlSjFabnFSSTZmbVd6RkNlV3UydkZsZ0xHak96eVdR?oc=5",
+      "published_at": "2026-12-28T07:05:00+09:00"
     },
     {
-      "category": "패션·유통",
+      "category": "국내 명품",
       "title": "[Who Is ?] 김덕주 신세계인터내셔날 패션부문 대표이사 - 비즈니스포스트",
       "summary": "[Who Is ?] 김덕주 신세계인터내셔날 패션부문 대표이사 비즈니스포스트",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmR0lXSFpVVEFYeElPZkp3N000TzlTNlUtNm9yY04zOXZCbFZhdnVpLWFNbUhoQWhaRHZDek9KbTZzdkIwYkR4NmxLNDdWVGFiV1hXanhJSlFVWDc0QjZoN1doZEhaV1lhQ0xzZWtqcnlSeGc?oc=5",
-      "date": "2026-12-28T07:00:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "‘몸값 300억 시대’ KBO리그를 향한 우려 [기자수첩] - 데일리안",
-      "summary": "‘몸값 300억 시대’ KBO리그를 향한 우려 [기자수첩] 데일리안",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPenptOEdlRDlJRXlWRXh2THFkM2tiOXdMOWx0UW1ZeXJRVk1aZjJWaXB0NlF1aUt4ZlduT051WURCNFdIbkkyTkdBQ1lBcGZkS194V1VmMDdJNTl1NG5NRXRHR0llLUFpRHdPUGdHSkotY2J1MHB2Nk9lVlg4OG5TdFozeXp0T3ZBXzZ4SXpDWFZqRkd5Ym40S3Zlei1aV1c0RGRteWJPMGp0SXNZMGdiRDVlOWpQQ190Znh5akdvWjNtWUxlX1RZV01tRHNWZDhSQUtyVF9PT0k1NDJxWmJ6RFc1OA?oc=5",
-      "date": "2026-12-28T07:00:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "Grêmio, 23세 Ronald의 FCSB 이적 구두 합의…잔류 지분 또는 50만 유로 요구 - 懂球帝",
-      "summary": "Grêmio, 23세 Ronald의 FCSB 이적 구두 합의…잔류 지분 또는 50만 유로 요구 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nNlM3ckdmcTFKdjdUUUhQRTYwLURYcEJUWkZxR3dlSFByNEhvSzczZ20zWU5qMzk5ei1DemNqZi0tYnFtQW5BTW1nMktXblE?oc=5",
-      "date": "2026-12-28T06:33:00+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "“스타일리스트와 K패션 쇼핑”...외국인 관광 와서 20조원 쓴다 - 서울경제",
-      "summary": "“스타일리스트와 K패션 쇼핑”...외국인 관광 와서 20조원 쓴다 서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxbU0xM3BxZlJMRW53MnVrX01OeVRWZmhzZG5hLXhNdTM4YTN4emJ1TUlwbUFPVXRBdHd4by1MVDNQeUdadDJiY05od2hXZlRrM2fSAVNBVV95cUxQd2lEUVUyeXBaRG5PVzU0bF80UThBcXFFcnMwWW9QdkJMRzYtMkpBOXlaLUU3ZmZ6eU12NzNXbHNIc3pqZjdwYndCUkpsOTdvb2tIVQ?oc=5",
-      "date": "2026-12-28T06:28:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "UAE 프로리그: TMW: 크리스티안 아슬라니, UAE 리그컵 명단서 연속 제외…완전 이적 불투명 - 懂球帝",
-      "summary": "UAE 프로리그: TMW: 크리스티안 아슬라니, UAE 리그컵 명단서 연속 제외…완전 이적 불투명 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01UFdPRnpYTUJWOGRlU3d6bDRlTkRPbEdsZGM3SWhDOXJFU3pMV2RybXBIc043WkR6OGY4cF9CaW5JalBMb1pHUWV1QmlTQUFVVDdHRm5RZw?oc=5",
-      "date": "2026-12-28T06:26:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "Widad Témara 대 Ittihad Riadi Tanger (0-0) 경기 결과, 통계, H2H & 다음 경기 - 懂球帝",
-      "summary": "Widad Témara 대 Ittihad Riadi Tanger (0-0) 경기 결과, 통계, H2H & 다음 경기 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQWh5Z2cxRVpHZFBtVGVLVFF5YlVqMjg3WnhFV0U0RkRoajlKMXBsX3RwRk0wVFdMVmlzaTFFVVp6RW1PVHJWbXZwdXYzSDJBMjd5S2hoaUxJSlZ3UXpjZWFhRTVBVnZ4RkZNUkVvelh2RXhKWU5mYUdUbWFHQjQ3Q1c0Q1ozS3phY29ELXdmQQ?oc=5",
-      "date": "2026-12-28T06:24:07+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "프리미어리그: 심판 블로거 \"하베르츠, 득점 전 팔로 볼 컨트롤…핸드볼 해당\" - 懂球帝",
-      "summary": "프리미어리그: 심판 블로거 \"하베르츠, 득점 전 팔로 볼 컨트롤…핸드볼 해당\" 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pRjU4TVVMei1GblAzY251bVdQQmZlUzQtd0w1WFZ2M3RDQzI3V1Ywal92RS1hUzRfX283QnZUN01jeG9mWldUV1RSRWFhQU9GcEpES2hBSQ?oc=5",
-      "date": "2026-12-28T06:20:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "Kirk Cousins, 종료 1분52초 전 인터셉션으로 Vikings 17-10 패배·팬 야유 - 懂球帝",
-      "summary": "Kirk Cousins, 종료 1분52초 전 인터셉션으로 Vikings 17-10 패배·팬 야유 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hekxmeEhid0QxeUo5MUdTblNwOEZOeGNrN1FCdzdKcGlROU1uSXZBcmloTjFRVTh6UzI0aVR1UGowcVBaZlVUUHFIZ21NNm8?oc=5",
-      "date": "2026-12-28T06:19:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "마테우스, \"바이에른, 케냐 친선전 취소하고 분데스리가와 챔스에 집중해야\" - 懂球帝",
-      "summary": "마테우스, \"바이에른, 케냐 친선전 취소하고 분데스리가와 챔스에 집중해야\" 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIaEhPUTRiUktvLXRCYnNWelZjdmtDa005eUZ2aThqdl9rNU95M0RXM1RQQVVKbWtWOWFBLUZmcGlxd0wyLXNTbFJtNVBBSWJGclRSekZ2SQ?oc=5",
-      "date": "2026-12-28T06:09:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "프리미어리그: 크리스털 팰리스, 모든 대회 통틀어 6경기 무패 행진 - 懂球帝",
-      "summary": "프리미어리그: 크리스털 팰리스, 모든 대회 통틀어 6경기 무패 행진 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NTVJoS2FZWkY0Z0ZEcXVFdklSRWlnNW9ta0xsVVJCY2pESmplb2tDTzNlVEhFWTgxOFllX1BMT21Pc2lEV1h1UUZoZWpoZ2ozR3J4UHVpNA?oc=5",
-      "date": "2026-12-28T06:08:00+09:00"
-    },
-    {
-      "category": "패딩·아우터",
-      "title": "싼 물건만 쏟아내더니…'명품 인재' 빨아들이는 中의 속내 - 한국경제",
-      "summary": "싼 물건만 쏟아내더니…'명품 인재' 빨아들이는 中의 속내 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ubzBOYzhERWlReUgxUUZpNDVGV0ZLNzdRMWJTbmU1RThqQWZYaWg1bFhPcllyTEdIZ3I4eXFHc0Fqazl5Z2ZVREFXTGxNbkVaMzBKd0w4VXV1dw?oc=5",
-      "date": "2026-12-28T06:00:06+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "Karim Benzema, 두바이 부동산에 2000만 유로 투자…연수입 1억 400만 달러 - 懂球帝",
-      "summary": "Karim Benzema, 두바이 부동산에 2000만 유로 투자…연수입 1억 400만 달러 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11TjJfVzVDR21wNzVuZHl2bW9leWFjWWhlcThROVZOVFljd1RFOWUyS0Y1VWhDRktHQVZwak43dmxIYzhIcjE3S0hpRzJZbjQ?oc=5",
-      "date": "2026-12-28T05:57:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "프리미어리그: 카이 하베르츠, 2024년 10월 이후 처음으로 아스널 3경기 연속 득점 - 懂球帝",
-      "summary": "프리미어리그: 카이 하베르츠, 2024년 10월 이후 처음으로 아스널 3경기 연속 득점 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sQ282UnZzcTNWS0wyUTlSR3RMVUhmUU5SQmtTWU5Nd3ZCclQwVjlCa080YnI5dzNCLXQ3R1RlcGs3Q05fMU52NFpmc3owdWRVdHUyQWMzMA?oc=5",
-      "date": "2026-12-28T05:38:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "그리스 슈퍼리그: 레모 프로일러, 스위스 알프스 휴가 중 올림피아코스 스티커 공개 - 懂球帝",
-      "summary": "그리스 슈퍼리그: 레모 프로일러, 스위스 알프스 휴가 중 올림피아코스 스티커 공개 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qd3p5OXEzLTNoNU5Dd3dlSnFPdkh4WHJ5Sk1rUUZkWmo5by0wdzRjcS0xV29qZ0stWHU5T0tpeWxOR29sWGlDQWRpTFpibG1XWXJNLVM4cw?oc=5",
-      "date": "2026-12-28T05:32:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "루마니아 리가 I: 전 CFR 클루이 구단주 파스카니, 24살 연하 여자친구 크리스마스 수영복 사진 공개 - 懂球帝",
-      "summary": "루마니아 리가 I: 전 CFR 클루이 구단주 파스카니, 24살 연하 여자친구 크리스마스 수영복 사진 공개 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iSGphcnFGam96NlQwRXRkTkZDNDAwcjFpaEpqYXp4NDRXUHVjV3kwUzNITUdlb0Y3NEFObmpJdDJfZ0hib3FtLWdfbWFWeFIwX25Wa3gxQQ?oc=5",
-      "date": "2026-12-28T05:26:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "토트넘, 리버풀 Cody Gakpo 영입 재추진…상대 전적 11경기 7골 4도움 - 懂球帝",
-      "summary": "토트넘, 리버풀 Cody Gakpo 영입 재추진…상대 전적 11경기 7골 4도움 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkSy1sbTFJdHMySWFJcm04ZmJYZ2tKa0g5dEpVNmtaS2txa3Q4TGtwS0FqeUl6eHhmSVV0aTRGODljRnI1dGFiOC1PQzltUm8?oc=5",
-      "date": "2026-12-28T05:18:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "사우디 매체: 알이티하드 수비수 하산 카데시, 91일 만에 훈련 복귀 - 懂球帝",
-      "summary": "사우디 매체: 알이티하드 수비수 하산 카데시, 91일 만에 훈련 복귀 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tbDdmMTJVRlotTlU3RGhuVkNZWUJPcERyQ2ZPZGROVFJsUmVpUHNvT3ljcUJQZ09IeWdyMHRpUFU3OFNVZzdUc29jU0dMc3ZHMnZoZUF1VQ?oc=5",
-      "date": "2026-12-28T04:59:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "UEFA 네이션스리그: 루마니아 전설 니쿨레스쿠 전처, 몰디브서 흰색 수영복 화보 공개 - 懂球帝",
-      "summary": "UEFA 네이션스리그: 루마니아 전설 니쿨레스쿠 전처, 몰디브서 흰색 수영복 화보 공개 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KM2N1bnVkTGZvdllpRDFuNlRhSU1qSzdkcGNneURGM0JxNjdaRDFhd1JFejZjY2JIWjVEWXBUVUFtaVc3NjUwR2E3cEQyWmIxNnVLaVF0Zw?oc=5",
-      "date": "2026-12-28T04:45:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "Andrei Burcă, Yunnan 떠나 Liaoning Tieren행…중국 팬들 \"때론 골키퍼까지 해야 했다\" - 懂球帝",
-      "summary": "Andrei Burcă, Yunnan 떠나 Liaoning Tieren행…중국 팬들 \"때론 골키퍼까지 해야 했다\" 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rVkpOV0l3UEZrWjRRb0RYOURHajc2MmxBZHZCQ1E3TjhjVVBCYnduNXdTd0hqTGlBb0tfaU50OVVvTEJ1dzF3SFpvT3d5cU0?oc=5",
-      "date": "2026-12-28T04:33:00+09:00"
+      "published_at": "2026-12-28T07:00:00+09:00"
     },
     {
       "category": "테니스",
-      "title": "무세티, 메드베데프 2-0 제압…알카라스와 식스 킹스 슬램 4강 맞대결 - 懂球帝",
-      "summary": "무세티, 메드베데프 2-0 제압…알카라스와 식스 킹스 슬램 4강 맞대결 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWVDl6ZW1VbHFBUVFNQU1nYlN6eGtGUmRxZ1ZLaWcwOWpsT2lrYjRCaUJ6SUhUb196VzVWUDdzeGlxQ2txVE1MSGFvUTQ2NXZUUHBiMUZGVQ?oc=5",
-      "date": "2026-12-28T04:17:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "신시내티, 좌완 Chafin·Allard와 마이너리그 계약…불펜 ERA 3위 최악 - 懂球帝",
-      "summary": "신시내티, 좌완 Chafin·Allard와 마이너리그 계약…불펜 ERA 3위 최악 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FdllhblR4WUhkc2pmbjRqX1lUeXlZbUFLMG42Y0tteE1JWEZtM28ySFZCaWRQN2Y2T0dVVUJVSE1WUHE3OGEyY3FSZmhRSHM?oc=5",
-      "date": "2026-12-28T04:03:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "David Feldman \"Mayweather, 맨손 격투로 McGregor와 재대결 원해\" - 懂球帝",
-      "summary": "David Feldman \"Mayweather, 맨손 격투로 McGregor와 재대결 원해\" 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xZWx4RmZJMFJETGptVnc3aTBER24tY2Y3eFlNd1dBNGh1QnkxWlYyZ0RTRU5iX2xQU3pxclRmR2Q1Q3RCclRhV213R1h5SGs?oc=5",
-      "date": "2026-12-28T04:03:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "AI 경기 분석: 세인트 존스턴 vs 애버딘 (FT 2-3) - 懂球帝",
-      "summary": "AI 경기 분석: 세인트 존스턴 vs 애버딘 (FT 2-3) 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oVDNLQ1Fvb3B4aVZhSGVRUVZlaE5lWkFvanZHOVdjNVB2OXRrQkx4Z0Z3UzJyb0NNQUtKdDViZnk2MjFBMWRtU05RcnVsSUJoVUtkQmJSZ0NzTldQNTUzdA?oc=5",
-      "date": "2026-12-28T04:01:45+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "파트리 구이하로, 마르카 선정 2025/26 여자 MVP 수상 - 懂球帝",
-      "summary": "파트리 구이하로, 마르카 선정 2025/26 여자 MVP 수상 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sbTM4Y21iSmNjSnNiLWtITzBHdVdDLWd3XzN2LTlRanR2eVVZVUZZZDMxak9iby1SM1FkZHE3NUVQYU5HczdMTEFmZjZ5bnVfdHhvdFk1RQ?oc=5",
-      "date": "2026-12-28T03:21:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "바르사 여자팀 페레 로메우 감독, 마르카 선정 2025/26시즌 최우수 감독 - 懂球帝",
-      "summary": "바르사 여자팀 페레 로메우 감독, 마르카 선정 2025/26시즌 최우수 감독 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzdnpIQVNzbUJCNEZEVFNkQXFQd0ZqOVVKQ01xc3JrRnJycWhqRVJSZ0w1eTNBMVlMcDVTaE5QaE1nU1VHcHB3NDJGNUNQNkxRM0Vtb1ctZw?oc=5",
-      "date": "2026-12-28T03:19:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "클라라 세라호르디, 마르카 선정 2025/26시즌 여자 신인상 수상 - 懂球帝",
-      "summary": "클라라 세라호르디, 마르카 선정 2025/26시즌 여자 신인상 수상 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YRkM4dWtzc0tuaFNVMWJEZDBxRGROUlVtYVY0RXhVZkdWOEhTZ2hxS0tJeGFVS0Z2aGVwTXFsSGZKQk1HeFVBb1hsaVBzMHlRaFdyeW5LYw?oc=5",
-      "date": "2026-12-28T03:19:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "걸프컵: 노박 조코비치, 리야드 도착…알렉산더 즈베레프와 첫 연습 완료 - 懂球帝",
-      "summary": "걸프컵: 노박 조코비치, 리야드 도착…알렉산더 즈베레프와 첫 연습 완료 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50TW1JMFY2WERtRzNrc2lOMFdzREpPbGRkZlJHd0ktTlVUVHJqZUJidjNDRm5WdUFRMUNGTW1KekQwWW9wS3kyWG1CcHYzc2MwZkJiTG5zNA?oc=5",
-      "date": "2026-12-28T03:09:00+09:00"
-    },
-    {
-      "category": "테니스",
-      "title": "무세티, 메드베데프에 2-4에서 4-5로 역전…러시아 선수 연속 4게임 차지 - 懂球帝",
-      "summary": "무세티, 메드베데프에 2-4에서 4-5로 역전…러시아 선수 연속 4게임 차지 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44bkJWRjRuZEpUQjI5Y2ZwQU1SVjNVUDlfNnVsdzF1bnNVN0hKbjJEQjhJc0pZOHV4OHBoMWY3azF2SWJydGhJcVl6TmlYNE0?oc=5",
-      "date": "2026-12-28T03:03:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "일왕배 2026 결승 경기 일정 - 懂球帝",
-      "summary": "일왕배 2026 결승 경기 일정 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wZWMzczlkY25ZWUpGSUVGNVFNbnJ1MzNrdmdpakp1d05NVWpqX2ZVVnpoMjNVblUzWE9ycjVPdi11SlFya3N4TFZuNGZ3YkZ4NHc?oc=5",
-      "date": "2026-12-28T02:57:46+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "라리가: 모레토: 셀타, 로멜루 루카쿠 측과 공식 협상 개시 결정 - 懂球帝",
-      "summary": "라리가: 모레토: 셀타, 로멜루 루카쿠 측과 공식 협상 개시 결정 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zVWQtd0FQOWdvU21ZeGhXTFJFRXBKVVgxN1VQRElBV2pUS2lJNnhtbWRYc0gxOGEzUWhkSHV2SGNmQzY5Tms2VnFLbFNyRVIyRDdXLWVWaw?oc=5",
-      "date": "2026-12-28T02:27:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "공식: 본머스 수비수 훌리안 아라우호, 몬테레이 임대 합류 - 懂球帝",
-      "summary": "공식: 본머스 수비수 훌리안 아라우호, 몬테레이 임대 합류 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0OGtMZWVRcTB0VmNGengzUE5nYklERnAwQ3hZNTV1T0F4NUVTLTJCUmhYMUJzT2h5X0xJZFluS0ZkWFlwdWRxQmRtLVR4QUp2ZWI1XzUtMA?oc=5",
-      "date": "2026-12-28T01:57:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "램퍼드, 프리미어리그 선제 실점 시 25경기 연속 무승 - 懂球帝",
-      "summary": "램퍼드, 프리미어리그 선제 실점 시 25경기 연속 무승 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zTEFGclNnWUlVRDljQVFyd0ZfVGtYdjlhYmhBUGxvc2o3X2R3LWRjRWR2SWdXNFhQV240ZFlORG1Idk9WRXplQ0t5dWZZUnpVay1EcHRabw?oc=5",
-      "date": "2026-12-28T01:50:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "스키라: 폴리타노, 베식타슈 이적에 열려… 나폴리 요구액은 500만 유로 - 懂球帝",
-      "summary": "스키라: 폴리타노, 베식타슈 이적에 열려… 나폴리 요구액은 500만 유로 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TNmlnXzBNb2pWNjNndHZqY01SSnpJNEZHdEk0dnFTLVRJV3EycjhHT2ZLV05KMHVTaEZjb0pwcE4xOTB5TWFVRVhSX1o5ZXRlZGdpeld4UQ?oc=5",
-      "date": "2026-12-28T01:40:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "스페인 800m 챔피언 David Barroso, CAPEX 7시즌 마감 후 국제 브랜드와 프로 계약 - 懂球帝",
-      "summary": "스페인 800m 챔피언 David Barroso, CAPEX 7시즌 마감 후 국제 브랜드와 프로 계약 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yajJuTEJSakJRT2hGS0pHYW0yQVVZa3RWTFFJZFJFZTVLTU9IQmpPTGVneG8tbUdJNXRNMnhiT2h2anNSMUt4V2dMMmYwWW8?oc=5",
-      "date": "2026-12-28T01:35:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "스페인 800m 챔피언 David Barroso, CAPEX와 7시즌 마무리…\"지금이 나에게 가장 좋은 선택\" - 懂球帝",
-      "summary": "스페인 800m 챔피언 David Barroso, CAPEX와 7시즌 마무리…\"지금이 나에게 가장 좋은 선택\" 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zRmJvenloaXcwaVhlSU11ZDlyR1NEOGVXeDRack96ZHA3UFNuei02LVZMbVROb19xZV9UVmxDc3V0UXV0VEVnbDJFV3lTeWM?oc=5",
-      "date": "2026-12-28T01:34:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "Massiré Sylla, 79분 결승골로 반등… Union Saint-Gilloise, Standard de Liège 3-0 격파 - 懂球帝",
-      "summary": "Massiré Sylla, 79분 결승골로 반등… Union Saint-Gilloise, Standard de Liège 3-0 격파 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoMVNFdlJyZzNUQUpYbE1zY2ZrSnRyUmRrRmJETVF4ZXpLcEkzemRyRllUZ0U4TlBUbVlOWk1IeFJfeDN6OTB2SzBZYlBtaWc?oc=5",
-      "date": "2026-12-28T01:34:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "인테르나치오날레, 세리에A 16경기서 25실점…상위 6개 팀 중 최악의 수비 - 懂球帝",
-      "summary": "인테르나치오날레, 세리에A 16경기서 25실점…상위 6개 팀 중 최악의 수비 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xRnZSYnlxTGxaZU1YUTFRdmZKU2dGRXNDdzZCQTZPZXRMbF9fYVRLR3h1T1VEVXo5ak5UUWZwYjhUNklZM0FjbmdJV3J0bUZiMEdaSFhRcw?oc=5",
-      "date": "2026-12-28T01:28:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "챔피언스리그: 릴, 챔스서 가능성 보인 18세 수비수 고피와 계약 연장 추진 - 懂球帝",
-      "summary": "챔피언스리그: 릴, 챔스서 가능성 보인 18세 수비수 고피와 계약 연장 추진 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VeUJOSkpZdUtrU214bDVGZTAxQlNvcHZGRmpua0pwcGRsT3hnNW9sWnNOb18xdGtRc0lfX3hXVlgyd3dEbW1OYUdCbFV3ZW41NHc2R1lidw?oc=5",
-      "date": "2026-12-28T01:21:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "옵타: 주앙 페드루, 이번 시즌 프리미어리그서 56분마다 공격 포인트 - 懂球帝",
-      "summary": "옵타: 주앙 페드루, 이번 시즌 프리미어리그서 56분마다 공격 포인트 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YVTl3TzVkZjBla19ZV05oU3RaM0l3OW1LOF9pUUh3RW5McWFNUHRGV3BJdW9waTFBd3poR2NsaktEMlJIOHV4MXVRcWZnMkRCZ1lpRzcxYw?oc=5",
-      "date": "2026-12-28T01:20:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "Castres Olympique, La Rochelle 원정 승리 후 홈에서 보르도와 맞붙는다 - 懂球帝",
-      "summary": "Castres Olympique, La Rochelle 원정 승리 후 홈에서 보르도와 맞붙는다 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mMUVtTHZfTVd4VlBwVVUwbTAxckVBQXUzVWFBZ0VnZmVsc1hMRE9OUE94SjY1YnRDaTVVcXNSSjBJRF9FRmo3MmdLOC1vSTQ?oc=5",
-      "date": "2026-12-28T01:20:00+09:00"
-    },
-    {
-      "category": "국내야구",
-      "title": "멘디에타 \"집 세 채는 왜 필요해?\"… 현역 선수들에게 조기 재무 설계 당부 - 懂球帝",
-      "summary": "멘디에타 \"집 세 채는 왜 필요해?\"… 현역 선수들에게 조기 재무 설계 당부 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00VFlFY1c4VUxEdzlNNmFCelBYV0RHU1R6aEpTWHJ2SUpjUUJLMGFrbWFURFRmTmVNblZlUmlrODFGTDlRM2Z5WktGNThPRVh1eERFY2FsZw?oc=5",
-      "date": "2026-12-28T01:10:00+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "[송년기획] 2026 '올해의 기록' - 어패럴뉴스",
-      "summary": "[송년기획] 2026 '올해의 기록' 어패럴뉴스",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWXVUUFJaUkl6N2ZNeGk0dUdQTW5GbjNUNVZFd0JPQzhGNFkwQWw2WWJJeFduZjJMOXMtbDF3UlJwNkYwQVRqbnpabjdXaVVhbS1samdlQTRzOHBubmlXOWJ3OEJGRlRwUnktZUZ3R1dyZUVxR0VYYWV3SlY2NUV2ZTQ4aXk?oc=5",
-      "date": "2026-12-28T01:03:21+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "[송년기획] 2026 올해의 매장 - 어패럴뉴스",
-      "summary": "[송년기획] 2026 올해의 매장 어패럴뉴스",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XQTRPYTI0Wkg3NjNrVm1KZjJESnZRaWhoMjhIVC1OVlk1bDBvVldyY2I1S09zT2hNOXV0MF92Q1h0a0pTeTlmUlV0OWwtaFlQdHN4OHdmZ2dHSW9RNlM4UXRwdWlFdFRhY3V4THg3cm9QMjRMZ3c?oc=5",
-      "date": "2026-12-28T01:03:21+09:00"
+      "title": "[포토] '테니스는 못참지' 최태원 SK그룹회장 - 머니투데이",
+      "summary": "[포토] '테니스는 못참지' 최태원 SK그룹회장 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84aERlUU5EdmFENDJDM3lVRmxwQlc3Z1lPdjIybFBIalFlQUdVM29IS0lRRWY5clBqQXVFZHA0M2hlS0ZBN1JsNGYyZzktbjJSSHhSY0JNeXBncGtIck5wSHVpU3ZHdTJlMFHSAW9BVV95cUxOVlJJWVVSdmdPU3U5Qm1jOGx6Ml9Fb0YyR0IxTTJfQW1XT3dmSWE5bnY0RHBDTzBFaTdCbUhhemdadTZFTkxhYm1aOTJDSnhaMktXZkJHd05CUmdoWVcyVGV6TTFYYTlvdkZCQ2JpRDQ?oc=5",
+      "published_at": "2026-12-28T06:10:49+09:00"
     },
     {
       "category": "패딩·아우터",
-      "title": "[송년기획] 2026 올해의 제품 - 어패럴뉴스",
-      "summary": "[송년기획] 2026 올해의 제품 어패럴뉴스",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LREMtYWZPcmdiSWVmYmNTeDlpT2FwRUxTR19GZWJsQmN1WTFzQ0JaRlBWN1hsall3bW5QQkdrSkRFanVoQnBuRU5Dd3hra3FvUEoxdlo1aFF4aE41dzRmOGdiYzBNck82MTB4SnVNUm84SHdiaUE?oc=5",
-      "date": "2026-12-28T01:03:21+09:00"
+      "title": "패딩도 눈치 보는 변덕 날씨…패션은 지금 기후와 전쟁 중 [비크닉] - 중앙일보",
+      "summary": "패딩도 눈치 보는 변덕 날씨…패션은 지금 기후와 전쟁 중 [비크닉] 중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12dUp6WV9UNVZON3VGRjRCSVUxdnJYMGtFRFFIUWRJOURKakNULXctYWJqMHR3YnFfaUZxZVZ5clBBNnBVY3lQdXgwUl9uN1hVVEJwUmRR?oc=5",
+      "published_at": "2026-12-28T06:00:01+09:00"
     },
     {
-      "category": "패션·유통",
-      "title": "한우·연어 40% 할인에 간편식 반값…유통업계, 연말 홈파티 특수 잡기 - 연합투데이",
-      "summary": "한우·연어 40% 할인에 간편식 반값…유통업계, 연말 홈파티 특수 잡기 연합투데이",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fQVlzRU9FWGJTUGQxbS16bjlUeWl6aTh4dXlCZ0pMbXg0dUpGZTVRVnZwbDY2aTduUnF5Q00tZ2tZdk1zUU8wcGxRQ0Z5bm52VVR0N1hoUnh3ZkZlNFZGdHAzVFBQZ1lEM1ZF0gFvQVVfeXFMT3NON3d4cDhVa1NfYS1DOWltcWhneGJNWEdoOHRRVTQxWTJkaXQxQVNIY1BNbDZ0Nm5fSGJ0SUMtaXhFcVlZSWtGTzB2NE1KN2dMd0FCSHRkbWlBZE45U0l6aFMyei1nY2FCWmNtNGpz?oc=5",
-      "date": "2026-12-28T01:02:40+09:00"
+      "category": "테니스",
+      "title": "테니스 선수 제시카 페굴라, 어머니가 태어난 서울에서 우승한 세계 5위 - Martin Cid Magazine",
+      "summary": "테니스 선수 제시카 페굴라, 어머니가 태어난 서울에서 우승한 세계 5위 Martin Cid Magazine",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOSmdkZW1QYmhvR1BxRkVwM3NHNlkydzNNYjNUWDVnaFh1NHFtQTVjdlJZSThIRUNqbDU1dnQxb0ZNQV9xaU1uQVYtNmd6N1dmSUlxNnpCUjBfeGVRX2JtcUgyLXJUZU0tNU1lX3otRUMxZVFWMlNPTkNNdElFUk5tM3RLODBZWnhJQ3hqTmZhWUtxQVMwSTdnVmtnck9ydC1EWjlJckRILXprYTNLYktWSHBVTVJSS3lzamJaOXJBRXFRLVpDdnhoVGRkbHRaQnlXUnJHcTZKejRBbndybUJzaVhuSWRwdVNiekw2VmRUa2liQ2FDamFBYk5mWGlCTDVpSFdOTWFqNkZsSUVfcUV3bWVPeDlIZ0pYdkVncy1kNlhDNThiVjlR?oc=5",
+      "published_at": "2026-12-28T05:30:01+09:00"
     },
     {
-      "category": "패션·유통",
-      "title": "창신동 봉제골목은 왜 낙산 자락에 자리 잡았나 - 비건뉴스",
-      "summary": "창신동 봉제골목은 왜 낙산 자락에 자리 잡았나 비건뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oYTVLX0l6RUtrY1NrUnp5bUpob3VhZjRBSGRtVElJemI1YmhhTnRiWkVDamNUTnJ2N0k0OVpKeEk5TkpPOWt5YTRjTEpPMXpZRENFVG82UFphb19nSTFVMXJUbGVkQQ?oc=5",
-      "date": "2026-12-28T00:32:36+09:00"
+      "category": "테니스",
+      "title": "[한번에쓱] '우승트로피는 테니스라켓!' 네이버x현대카드 THE SIX 우승한 안드레예바 - 머니투데이",
+      "summary": "[한번에쓱] '우승트로피는 테니스라켓!' 네이버x현대카드 THE SIX 우승한 안드레예바 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ycUJIYlAxVDZjUUpWZVRaRWdWWTZEd1ExNlMteTg0VUdfcGpZNnZsZktjWmhkX1lMR3pIaDdud3ZXZlhNUURnS19XcmQ5RTFHZHVQTWZGU09lS29BZUppd0dtREgzS1VDcFHSAW9BVV95cUxNSjdTS2dXNGVBaG54N1JlQmt2cjJfcFl6NlJkNlVaQ1AxR0owNE9RQ3lYaTEzMDJia2tGYzNLR3BFNkd2bWtFXzhJUkJDMm9EOHV6dGFVd05VenVzdm1UdjUxM25FTFV3dlYzbTV0RTA?oc=5",
+      "published_at": "2026-12-28T05:22:00+09:00"
+    },
+    {
+      "category": "패딩·아우터",
+      "title": "“다운 패딩 꺼내 걸 때”…옷장에 눌리지 않을 공간 둬야 - 비건뉴스",
+      "summary": "“다운 패딩 꺼내 걸 때”…옷장에 눌리지 않을 공간 둬야 비건뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nNVpvZ0huOUtGNXpLZ25aVTlJekMweUFvMGR1dmJvZmVleVdsVXNud2hfc1E4Q0ZpencySkx1c0JSM3k2a2hZVHU5QTlnQlhWVGhES0w3UDhhcWxfV3RscVJOeWs5QQ?oc=5",
+      "published_at": "2026-12-28T04:05:42+09:00"
+    },
+    {
+      "category": "테니스",
+      "title": "안동시청 테니스팀, 지역 꿈나무에 재능기부 - 매일신문",
+      "summary": "안동시청 테니스팀, 지역 꿈나무에 재능기부 매일신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaekxfaUR0dVBBUllfeDhJT0Zabkwwb0VTT19QOF9VME82NUFMNm0wLVU2d1UwR3VhbkRZSjR0VDNUVUV4bkhQbWdmaUkzSU5zOWhTTjJVa1c4Vm9pUjNRUXV3?oc=5",
+      "published_at": "2026-12-28T01:23:40+09:00"
+    },
+    {
+      "category": "테니스",
+      "title": "19세 테니스 천재, 호랑이 언니 잡았다 - 조선일보",
+      "summary": "19세 테니스 천재, 호랑이 언니 잡았다 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdGZ3OXVMNl8zY2hJbEIxbVVQUzNvQ3VDNWlhM1ZRVlJJbFR5QjJnajBGVTVCaUxTSml0M2Z2TC01T3NZWjdjN1A1bldmeGU5UGp5bHRqNzNfbmMyZ202Q1ByVmNKazhULWhVU0ZfQURpdHc4S1N4UXVsVTF6TTdiVEdVVGJ5VE9iY2Q4?oc=5",
+      "published_at": "2026-12-28T00:38:00+09:00"
+    },
+    {
+      "category": "테니스",
+      "title": "\"걸그룹보다 낫잖아! 영구 소장이다\"…미녀 테니스 스타, 연분홍 미니스커트 '핑크 산타' 대변신→탄탄한 허벅지로 건강미도 뽐냈다 - www.xportsnews.com",
+      "summary": "\"걸그룹보다 낫잖아! 영구 소장이다\"…미녀 테니스 스타, 연분홍 미니스커트 '핑크 산타' 대변신→탄탄한 허벅지로 건강미도 뽐냈다 www.xportsnews.com",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxWXI1dHZsREx5aFg2dWRxeUx1VHdOZFF5SS01ZjNTaDZnZnllYUszREdlYURQVFhBaXIydlZKRUhhZVFhWk96TER3ejU1dURfdF85YQ?oc=5",
+      "published_at": "2026-12-28T00:33:39+09:00"
+    },
+    {
+      "category": "테니스",
+      "title": "\"한국에 맛있는 식당 너무 많아요\" 테니스 여제 사발렌카, 더 식스 준우승에도 '한국에 대만족' - 머니투데이",
+      "summary": "\"한국에 맛있는 식당 너무 많아요\" 테니스 여제 사발렌카, 더 식스 준우승에도 '한국에 대만족' 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NZU5ZRk5iN3RsQWk0VzEyakhVai1wN3NGMDBNNUwzbzJQRGxPbXVrS3F3ZnE2Y3lUaEdvV0liX2JzWWJuRFJ5TzhjeHFQUXFIUmNGeE9IcnJJSlJMYnhkQ0pnUnJRNEZvV1HSAW9BVV95cUxNaEFZdnZxRUVkS0ktUk1KYUVvWi1lbENUYTRnR0pnQ0d1VmRKd0pxN0RkRUpwUGdQRFhkZDNBZ1Bka1UwWFRvRTdXYkh1d056SEh0dEh5azE2M1RLajdlM0UyTkFza2N5UlB0ZV9kVEU?oc=5",
+      "published_at": "2026-12-28T00:14:00+09:00"
     },
     {
       "category": "패션·유통",
       "title": "4조 시대 연 신세계…백화점 3사, 외국인 특수에 ‘활짝ʼ [2026 유통결산 ③백화점] - 한국금융신문",
       "summary": "4조 시대 연 신세계…백화점 3사, 외국인 특수에 ‘활짝ʼ [2026 유통결산 ③백화점] 한국금융신문",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnMENDbkpfTnhxVWtBcEtlaUpJVkJ1eFhCTlBMRGRqTEkwcmtma1BVQ21WZFI3UGQxRGF5a1QyeU5nME85eHVKY2pkOTlFbldOWVhhaTVWd0FRZ1ZDazBaMmpMZS1qUHBCUmxlNnRXLWJpUTRBcUxMZXkxWjA?oc=5",
-      "date": "2026-12-28T00:00:00+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "회사는 기울고 인재는 빛났다…유통가 휩쓰는 ‘요기요맨’ - 한국금융신문",
-      "summary": "회사는 기울고 인재는 빛났다…유통가 휩쓰는 ‘요기요맨’ 한국금융신문",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FaDE1MXpORDlvOVpQT3VUMUtnU1dySVVGTThtUDFDUXhjYzZBeWZ5VlpNSkpERDV0dmVBRjM5bl9uRmtXNDJNU2R4OUMwV3RrT1JIaXJ1em9CYlo2TFN3bVJYOElQcWdNN05RN0QxWGlCSUo5TnB3azVJT3U?oc=5",
-      "date": "2026-12-28T00:00:00+09:00"
-    },
-    {
-      "category": "패션·유통",
-      "title": "몽클레르, 롯데 에비뉴엘 월드타워점 리뉴얼 오픈 - 어패럴뉴스",
-      "summary": "몽클레르, 롯데 에비뉴엘 월드타워점 리뉴얼 오픈 어패럴뉴스",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZnZNczUtUXpjcWZ1XzhzRFg0WFpmVXdYMVdYQWZuR2h1WENTTXdYRVplSDRSdmNzQndRc2xrSTQ2SlR5SWlvU24zUmY1M2RWVlRFQTBiQWE3TGduZ09JMjBMZkh6RXJvaXBKTlpOV2hFWEc3a0RPUk03bGNjbUN3WXB2dnJNeXQ0Y2RCV2JKeWR1TUV4LVFBVlM1OWtydw?oc=5",
-      "date": "2026-12-28T00:00:00+09:00"
+      "published_at": "2026-12-28T00:00:00+09:00"
     }
   ]
 }
