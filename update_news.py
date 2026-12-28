@@ -105,19 +105,19 @@ if category == "국내야구":
 
     text_to_check = title + " " + summary
 
-    if any(word.lower() in text_to_check.lower()
-           for word in exclude_words):
-        continue
+if any(word.lower() in text_to_check.lower()
+       for word in exclude_words):
+    continue
 
 seen.add(link)
 
-                if not summary:
-                    summary = "원문 기사를 확인해 주세요."
+if not summary:
+    summary = "원문 기사를 확인해 주세요."
 
-                articles.append({
-                    "category": category,
-                    "title": title,
-                    "summary": summary,
+articles.append({
+    "category": category,
+    "title": title,
+    "summary": summary,
                     "link": link,
                     "date": published_date.isoformat()
                 })
